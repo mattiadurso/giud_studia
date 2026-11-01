@@ -131,6 +131,10 @@ flashcards/                      ← repo root (GitHub repo is "flashcards"; was
     Scienze_terra/               ← course 7: "scienze della terra con immagini.pdf" (48pp, exam-answer dispensa,
                                     Benciolini a.a. 2024/25) + its extracted .txt. One PDF → 12 per-chapter banks
                                     under questions/Scienze_terra/ (topic "scienze-terra").
+    Bio 1/                       ← course 8: Dispense_Botanica_Snella.pdf (36pp, "Dispense di botanica": taxonomy,
+                                    prokaryotes, algae, bryophytes/pteridophytes, gymno/angiosperms, fungi, lichens)
+                                    + its extracted .txt. Overlaps Biodiversità vegetale in topic but is a separate,
+                                    condensed source → 6 banks under questions/Bio_1/ (topic "botanica").
   questions/                     ← the question banks the website actually loads
     index.json                   ← MANIFEST. Lists every bank file; a file not listed here is invisible to the site
     Anatomia_e_Biologia/         ← one JSON bank per species/lecture (cervo.json, capriolo.json, …)
@@ -153,6 +157,11 @@ flashcards/                      ← repo root (GitHub repo is "flashcards"; was
                                     geologica, c05 raggi X, c06 mineralogia, c07 petrologia magmatica, c08
                                     sedimentaria, c09 metamorfica, c10 stratigrafia, c11 geologia strutturale,
                                     c12 interno della Terra.
+    Bio_1/                       ← 6 banks from the botany dispensa (227 questions, topic "botanica", label
+                                    "Botanica (Bio 1)", id prefix bot-pN-): p1 tassonomia, p2 procarioti, p3
+                                    eucarioti/alghe, p4 briofite/pteridofite, p5 gimnosperme/angiosperme, p6 funghi/licheni.
+                                    NB: folder is "Bio_1" (no space) mirroring docs/"Bio 1"; distinct from the
+                                    deleted Biologia/ banks.
     easter-eggs.json             ← hidden "bonus" questions; deliberately NOT in index.json; spliced in at random
   tests/
     test_question_banks.py       ← validates every bank + index.json against QUESTION_FORMAT.md (plain python3)

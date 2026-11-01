@@ -1,0 +1,623 @@
+[
+  {
+    "id": "bot-p5-seme-vantaggi-001",
+    "topic": "botanica",
+    "question": "Perché il seme è considerato una delle innovazioni più importanti del mondo vegetale?",
+    "suggestion": "Pensa a protezione, nutrimento e acqua.",
+    "options": [
+      "Protegge e nutre l'embrione e rende la gamia indipendente dall'acqua",
+      "Permette alla pianta di riprodursi senza gameti e quindi senza alcuna meiosi",
+      "Elimina del tutto la fase gametofitica dal ciclo vitale delle spermatofite"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il seme offre all'embrione protezione e nutrienti (amido e proteine), garantendo grande capacità di sopravvivenza, e la gamia diventa del tutto indipendente dall'acqua.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.25"
+  },
+  {
+    "id": "bot-p5-eterosporia-estrema-002",
+    "topic": "botanica",
+    "question": "Che cosa si intende per eterosporia estrema nelle spermatofite?",
+    "suggestion": "Le spore sono diverse non solo per dimensione.",
+    "options": [
+      "La produzione di spore tutte uguali in quantità enormi",
+      "La perdita completa delle spore, sostituite direttamente dai gameti",
+      "La formazione di spore totalmente diverse per forma e dimensione"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le spermatofite sono eterosporee; la produzione dei semi è definita eterosporia estrema, cioè formazione di spore totalmente diverse per forma e dimensione (microspore → polline, megaspore → ovulo).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.25"
+  },
+  {
+    "id": "bot-p5-microgametofito-003",
+    "topic": "botanica",
+    "question": "In che cosa consiste il microgametofito maschile delle spermatofite?",
+    "suggestion": "Viene trasportato dal vento o dagli insetti.",
+    "options": [
+      "Nell'ovulo, che una volta fecondato diventa seme",
+      "Nella nocella, struttura carnosa del megasporangio",
+      "Nel granulo pollinico"
+    ],
+    "correctIndex": 2,
+    "explanation": "Il microgametofito maschile consiste nel granulo pollinico, che porta il materiale fecondo al gametofito femminile; il megagametofito femminile consiste nell'ovulo.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.25"
+  },
+  {
+    "id": "bot-p5-seme-def-004",
+    "topic": "botanica",
+    "question": "Che cos'è un seme?",
+    "suggestion": "Pensa a che cosa diventa l'ovulo.",
+    "options": [
+      "Un ovulo maturo contenente un embrione",
+      "Un megasporangio che libera le megaspore nell'ambiente",
+      "Un granulo pollinico rivestito da esina e intina"
+    ],
+    "correctIndex": 0,
+    "explanation": "Un seme è un ovulo maturo contenente un embrione; l'ovulo immaturo è il megasporangio rivestito da strati di tegumento.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.25"
+  },
+  {
+    "id": "bot-p5-fill-micropilo-005",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "L'apertura del tegumento dell'ovulo, modificata per accogliere i granuli pollinici, si chiama ___.",
+    "answers": [["micropilo"]],
+    "suggestion": "È una 'piccola porta'.",
+    "explanation": "Il micropilo è l'apertura del tegumento che facilita l'ingresso del polline o del tubetto pollinico.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.26"
+  },
+  {
+    "id": "bot-p5-nocella-006",
+    "topic": "botanica",
+    "question": "Che cosa accade alla megaspora durante la formazione dell'ovulo?",
+    "suggestion": "Il megasporangio smette di liberare spore.",
+    "options": [
+      "Viene trattenuta nel megasporangio, in una struttura carnosa detta nocella",
+      "Viene liberata nell'ambiente e germina sul terreno",
+      "Si divide subito per meiosi formando quattro granuli pollinici maschili funzionali"
+    ],
+    "correctIndex": 0,
+    "explanation": "La megaspora viene trattenuta nel megasporangio, nella nocella: il megasporangio non rilascia più spore e sopravvive una sola megaspora, che forma un megagametofito endosporico.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf pp.25-26"
+  },
+  {
+    "id": "bot-p5-progimnosperme-007",
+    "topic": "botanica",
+    "question": "Da quali piante si pensa che si siano generate le prime piante a seme?",
+    "suggestion": "Avevano caratteri intermedi tra piante senza seme e con seme.",
+    "options": [
+      "Dalle briofite antocerote",
+      "Dalle felci acquatiche leptosporangiate",
+      "Dalle progimnosperme eterosporee"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le progimnosperme (circa 300 Ma fa) avevano caratteri intermedi, eustele e crescita secondaria con cambio bifacciale; probabilmente dalle forme eterosporee si generarono le prime piante a seme.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.26"
+  },
+  {
+    "id": "bot-p5-pteridospermales-008",
+    "topic": "botanica",
+    "question": "Che cosa erano le Pteridospermales?",
+    "suggestion": "Sono 'pseudogimnosperme' estinte.",
+    "options": [
+      "Felci a seme, che trattenevano le spore invece di liberarle",
+      "Gimnosperme con strutture simili a fiori per trattenere l'ovulo",
+      "Piante estinte molto simili alle attuali conifere"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le Pteridospermales erano felci a seme che trattenevano le spore; le Bennettitales avevano strutture simili a fiori, le Cordaitales erano simili a conifere.",
+    "difficulty": "hard",
+    "source": "Dispense_Botanica_Snella.pdf p.26"
+  },
+  {
+    "id": "bot-p5-gimnosperma-nome-009",
+    "topic": "botanica",
+    "question": "Che cosa significa il termine gimnosperma?",
+    "suggestion": "'Gymnos' = nudo.",
+    "options": [
+      "Pianta a seme nudo, esposto sugli sporofilli",
+      "Pianta a seme vestito, protetto dai carpelli",
+      "Pianta senza seme che si riproduce per spore"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gimnosperma significa «pianta a seme nudo»: ovuli e semi sono esposti sulla superficie degli sporofilli. «Seme vestito» descrive le angiosperme.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.26"
+  },
+  {
+    "id": "bot-p5-omoxilo-010",
+    "topic": "botanica",
+    "question": "Che tipo di legno hanno le gimnosperme?",
+    "suggestion": "È formato quasi solo da un tipo di cellula.",
+    "options": [
+      "Eteroxilo, formato da trachee, tracheidi e vasi",
+      "Privo di lignina, con sole cellule parenchimatiche",
+      "Omoxilo, formato quasi solo da tracheidi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le gimnosperme hanno legno omoxilo, omogeneo e formato quasi solo da tracheidi; le angiosperme hanno legno eteroxilo.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.26"
+  },
+  {
+    "id": "bot-p5-monopodiale-011",
+    "topic": "botanica",
+    "question": "Perché le gimnosperme hanno generalmente una forma a piramide?",
+    "suggestion": "Una gemma domina sulle altre.",
+    "options": [
+      "Per la crescita monopodiale, con la gemma apicale dominante",
+      "Per la crescita simpodiale, con più gemme laterali dominanti",
+      "Per l'assenza totale di crescita secondaria nel fusto"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le gimnosperme hanno di norma crescita monopodiale, con la gemma apicale dominante, che dà alla pianta una forma a piramide.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.26"
+  },
+  {
+    "id": "bot-p5-anemofila-012",
+    "topic": "botanica",
+    "question": "Come avviene di base l'impollinazione nelle gimnosperme?",
+    "suggestion": "Non serve l'acqua.",
+    "options": [
+      "Tramite il vento",
+      "Tramite gli insetti pronubi",
+      "Tramite l'acqua piovana"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nelle gimnosperme l'impollinazione non necessita di acqua ed è di base anemofila, cioè affidata al vento.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.26"
+  },
+  {
+    "id": "bot-p5-poliembrionia-013",
+    "topic": "botanica",
+    "question": "Che cos'è la poliembrionia nelle gimnosperme?",
+    "suggestion": "I macrosporangi producono diversi archegoni.",
+    "options": [
+      "La fecondazione di più cellule uovo con formazione di più embrioni",
+      "La produzione di più granuli pollinici da un'unica microspora",
+      "La formazione di più semi da un unico ovulo, senza alcuna fecondazione"
+    ],
+    "correctIndex": 0,
+    "explanation": "Poiché i macrosporangi producono diversi archegoni, può essere fecondata più di una cellula uovo, con più embrioni (poliembrionia); di solito ne sopravvive uno solo.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.26"
+  },
+  {
+    "id": "bot-p5-riproduzione-lenta-014",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza i tempi di riproduzione delle gimnosperme?",
+    "suggestion": "Possono passare anni.",
+    "options": [
+      "La fecondazione avviene pochi minuti dopo l'impollinazione",
+      "Il seme si forma prima ancora dell'impollinazione, già nel cono giovane",
+      "Tra l'ingresso del polline e la fecondazione possono passare anni"
+    ],
+    "correctIndex": 2,
+    "explanation": "La riproduzione delle gimnosperme è rallentata: dall'ingresso del polline nel gametofito femminile alla fecondazione e alla formazione del seme possono passare anni.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.26"
+  },
+  {
+    "id": "bot-p5-phyla-gimno-015",
+    "topic": "botanica",
+    "question": "Quali sono i quattro phyla delle gimnosperme viventi?",
+    "suggestion": "Uno contiene una sola specie, Ginkgo biloba.",
+    "options": [
+      "Coniferophyta, Cycadophyta, Ginkgophyta e Gnetophyta",
+      "Pinaceae, Cupressaceae, Taxaceae e Araucariaceae",
+      "Lycopodiophyta, Monilophyta, Bryophyta e Anthocerotophyta"
+    ],
+    "correctIndex": 0,
+    "explanation": "I phyla sono Coniferophyta, Cycadophyta, Ginkgophyta e Gnetophyta. Pinaceae, Cupressaceae, Taxaceae e Araucariaceae sono famiglie dell'ordine Pinales.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.27"
+  },
+  {
+    "id": "bot-p5-brachiblasti-016",
+    "topic": "botanica",
+    "question": "Che cosa sono i brachiblasti delle Pinaceae?",
+    "suggestion": "'Brachi-' = corto.",
+    "options": [
+      "Rami allungati con gli aghi inseriti attorno a spirale",
+      "Squame che proteggono le coppie di ovuli alla base",
+      "Rami corti in cui gli aghi sono presenti a ciuffi"
+    ],
+    "correctIndex": 2,
+    "explanation": "I brachiblasti sono rami corti con aghi a ciuffi; i macroblasti sono rami allungati con aghi inseriti attorno.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.27"
+  },
+  {
+    "id": "bot-p5-cupressaceae-foglie-017",
+    "topic": "botanica",
+    "question": "Come sono le foglie delle Cupressaceae?",
+    "suggestion": "Si sovrappongono come tegole.",
+    "options": [
+      "Aghiformi a ciuffi su brachiblasti",
+      "Pennato-composte, simili a quelle delle palme",
+      "Squamiformi, disposte a embrice"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nelle Cupressaceae le foglie sono squamiformi, piccoli elementi sovrapposti a embrice come tegole; il ginepro è l'unica eccezione con foglie aghiformi.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf pp.27-28"
+  },
+  {
+    "id": "bot-p5-squame-018",
+    "topic": "botanica",
+    "question": "Nel cono femminile delle Pinaceae, quale funzione hanno le squame ovulifere?",
+    "suggestion": "Il nome lo dice.",
+    "options": [
+      "Contengono le sacche polliniche con i granuli",
+      "Liberano le spore per contrazione dell'annulus",
+      "Proteggono le coppie di ovuli alla base"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le squame ovulifere proteggono le coppie di ovuli alla base; quelle copritrici proteggono le intere nocelle. Le sacche polliniche si trovano negli strobili maschili.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.27"
+  },
+  {
+    "id": "bot-p5-sottofamiglie-019",
+    "topic": "botanica",
+    "question": "Nelle Pinaceae, quale sottofamiglia porta gli aghi su brachiblasti a ciuffi da 2 a 5?",
+    "suggestion": "È la sottofamiglia dei pini.",
+    "options": [
+      "Abietoideae",
+      "Laricoideae",
+      "Pinoideae"
+    ],
+    "correctIndex": 2,
+    "explanation": "Abietoideae: aghi direttamente sul ramo; Pinoideae: su brachiblasti a ciuffi da 2 a 5; Laricoideae: su brachiblasti con più di 8 aghi e anche su macroblasti.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.28"
+  },
+  {
+    "id": "bot-p5-abete-020",
+    "topic": "botanica",
+    "question": "Quale carattere distingue Abies alba (abete bianco) da Picea abies (abete rosso)?",
+    "suggestion": "Guarda i coni e la pagina inferiore degli aghi.",
+    "options": [
+      "Coni eretti che si sfaldano e due strisce bianche sotto gli aghi",
+      "Coni penduli e interi e pagina inferiore uniforme",
+      "Aghi riuniti a ciuffi su brachiblasti e corteccia di colore rossastro"
+    ],
+    "correctIndex": 0,
+    "explanation": "Abies alba ha aghi più larghi con due strisce bianche sulla pagina inferiore, inserzione a disco, coni eretti che si sfaldano e corteccia bianco-grigia; Picea abies ha coni interi e penduli e pagina inferiore uniforme.",
+    "difficulty": "hard",
+    "source": "Dispense_Botanica_Snella.pdf p.28"
+  },
+  {
+    "id": "bot-p5-larice-021",
+    "topic": "botanica",
+    "question": "Quale caratteristica rende unico il larice (Larix decidua) tra le Pinaceae?",
+    "suggestion": "Pensa all'inverno.",
+    "options": [
+      "È l'unica Pinacea che perde le foglie",
+      "È l'unica Pinacea con foglie squamiformi",
+      "È l'unica Pinacea dioica con arillo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il larice è l'unica Pinacea che perde le foglie; ha aghi su brachiblasti con più di 8 elementi e anche su macroblasti.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.28"
+  },
+  {
+    "id": "bot-p5-fill-galbulo-022",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "La struttura femminile rigida e globosa delle Cupressaceae, che si apre lungo suture per liberare i semi, si chiama ___.",
+    "answers": [["galbulo"]],
+    "suggestion": "Nel ginepro è carnoso e si usa per il gin.",
+    "explanation": "Il galbulo è la parte femminile delle Cupressaceae; nel cipresso è grosso e legnoso, nel ginepro carnoso.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.28"
+  },
+  {
+    "id": "bot-p5-ginepro-023",
+    "topic": "botanica",
+    "question": "Che cosa rende il ginepro un'eccezione tra le Cupressaceae?",
+    "suggestion": "Guarda le foglie.",
+    "options": [
+      "È l'unica Cupressacea con foglie aghiformi",
+      "È l'unica Cupressacea con coni penduli",
+      "È l'unica Cupressacea priva di galbulo legnoso"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il ginepro è l'unica Cupressacea con foglie aghiformi e fa eccezione anche alla crescita monopodiale; il suo galbulo è carnoso.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.28"
+  },
+  {
+    "id": "bot-p5-tasso-arillo-024",
+    "topic": "botanica",
+    "question": "Quale parte del tasso (Taxus baccata) non contiene l'alcaloide velenoso taxina?",
+    "suggestion": "È un falso frutto carnoso.",
+    "options": [
+      "Gli aghi",
+      "Il seme",
+      "L'arillo",
+      "La corteccia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Il tasso contiene taxina in tutte le parti tranne l'arillo, il falso frutto carnoso che avvolge il seme; gli uccelli non digeriscono il seme e lo disperdono.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.28"
+  },
+  {
+    "id": "bot-p5-cicadi-025",
+    "topic": "botanica",
+    "question": "Quale carattere arcaico conservano le Cycadophyta?",
+    "suggestion": "Riguarda i gameti maschili.",
+    "options": [
+      "Spermatozoidi flagellati",
+      "Gametofito dominante sullo sporofito",
+      "Riproduzione per sole spore"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le Cycadophyta hanno spermatozoidi flagellati, carattere arcaico; sono piante dioiche simili a palme, con radici coralloidi spesso simbionti con cianobatteri.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.29"
+  },
+  {
+    "id": "bot-p5-ginkgo-026",
+    "topic": "botanica",
+    "question": "Quale caratteristica del phylum Ginkgophyta è citata nella dispensa?",
+    "suggestion": "È un phylum molto 'povero'.",
+    "options": [
+      "Comprende numerose famiglie di conifere sempreverdi",
+      "Comprende una sola specie, Ginkgo biloba",
+      "Comprende arbusti privi di foglie dei climi mediterranei"
+    ],
+    "correctIndex": 1,
+    "explanation": "Il phylum Ginkgophyta include una sola famiglia, con un solo genere e un'unica specie: Ginkgo biloba, dioica e caducifoglia. Gli arbusti senza foglie sono Ephedra (Gnetophyta).",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.29"
+  },
+  {
+    "id": "bot-p5-ginkgo-odore-027",
+    "topic": "botanica",
+    "question": "Perché i falsi frutti di Ginkgo biloba sono maleodoranti a maturità?",
+    "suggestion": "È un acido grasso dall'odore sgradevole.",
+    "options": [
+      "Perché liberano acido butirrico",
+      "Perché contengono taxina",
+      "Perché fermentano grazie ai lieviti"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gli ovuli di Ginkgo sono contenuti in falsi frutti sferici, maleodoranti a maturità perché liberano acido butirrico.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.29"
+  },
+  {
+    "id": "bot-p5-carpello-028",
+    "topic": "botanica",
+    "question": "Che cos'è il carpello delle angiosperme?",
+    "suggestion": "È una foglia trasformata.",
+    "options": [
+      "Una foglia modificata che avvolge il seme",
+      "Il tessuto nutritivo triploide del seme maturo",
+      "L'apertura del tegumento per il polline"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il carpello è una foglia modificata che avvolge il seme; l'insieme dei carpelli chiusi costituisce l'ovario, che a maturità diventa frutto.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.29"
+  },
+  {
+    "id": "bot-p5-seme-vestito-029",
+    "topic": "botanica",
+    "question": "Quali vantaggi offre la protezione dei semi nei carpelli delle angiosperme?",
+    "suggestion": "Pensa alla dispersione.",
+    "options": [
+      "Maggiore protezione e dispersione più efficace, anche tramite animali",
+      "Impollinazione esclusivamente anemofila e semi sempre più leggeri",
+      "Riproduzione senza fecondazione e totale assenza di endosperma nel seme"
+    ],
+    "correctIndex": 0,
+    "explanation": "I carpelli offrono maggiore protezione del seme e una dispersione più efficace: mentre le gimnosperme sfruttano il vento, le angiosperme possono sfruttare anche gli animali.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.29"
+  },
+  {
+    "id": "bot-p5-floema-030",
+    "topic": "botanica",
+    "question": "Da che cosa è composto il floema delle angiosperme?",
+    "suggestion": "Trasporta la linfa elaborata.",
+    "options": [
+      "Da trachee e tracheidi",
+      "Da tubi cribrosi",
+      "Da idroidi e leptoidi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Il floema è composto da tubi cribrosi, cellule conduttrici della linfa elaborata; lo xilema, con trachee, tracheidi e vasi, trasporta la linfa grezza.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.29"
+  },
+  {
+    "id": "bot-p5-megagametofito-031",
+    "topic": "botanica",
+    "question": "Com'è formato il megagametofito maturo delle angiosperme?",
+    "suggestion": "Una delle cellule ha due nuclei.",
+    "options": [
+      "Da tre cellule, una vegetativa e due spermatiche",
+      "Da sette cellule e otto nuclei",
+      "Da quattro megaspore aploidi tutte funzionali"
+    ],
+    "correctIndex": 1,
+    "explanation": "Il megagametofito maturo ha sette cellule e otto nuclei; il microgametofito maturo ha solo tre cellule. Non ci sono anteridi né archegoni.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.30"
+  },
+  {
+    "id": "bot-p5-cellula-vegetativa-032",
+    "topic": "botanica",
+    "question": "Nel granulo pollinico delle angiosperme, quale cellula forma il tubetto pollinico?",
+    "suggestion": "L'altra cellula, generativa, viene spinta verso l'interno.",
+    "options": [
+      "La cellula generativa",
+      "La cellula vegetativa",
+      "L'oosfera"
+    ],
+    "correctIndex": 1,
+    "explanation": "Dalla mitosi della microspora nascono due cellule: la vegetativa forma il tubetto pollinico, la generativa viene spinta verso l'interno.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.30"
+  },
+  {
+    "id": "bot-p5-esina-033",
+    "topic": "botanica",
+    "question": "Perché il polline resiste al dissecamento?",
+    "suggestion": "Ha due pareti di diversa composizione.",
+    "options": [
+      "Per una parete esterna di chitina, simile a quella delle ife dei funghi",
+      "Per un rivestimento di peptidoglicano come nei batteri",
+      "Per l'esina di sporopollenina e l'intina di cellulosa e pectine"
+    ],
+    "correctIndex": 2,
+    "explanation": "Il microgametofito resiste al dissecamento grazie a due pareti: l'esina esterna, di sporopollenina, e l'intina interna, di cellulosa e pectine.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.30"
+  },
+  {
+    "id": "bot-p5-antipodali-034",
+    "topic": "botanica",
+    "question": "Nel megagametofito, quale ruolo hanno le tre cellule antipodali?",
+    "suggestion": "Le sinergidi hanno funzione di nutrizione.",
+    "options": [
+      "Vengono fecondate e formano l'embrione",
+      "Si uniscono al secondo nucleo spermatico",
+      "Non sono implicate nella fecondazione"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le antipodali non sono implicate nella fecondazione; le sinergidi hanno funzione di nutrizione; l'oosfera viene fecondata; la cellula centrale con i due nuclei polari forma l'endosperma.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.30"
+  },
+  {
+    "id": "bot-p5-doppia-fecondazione-035",
+    "topic": "botanica",
+    "question": "Che cosa produce la doppia fecondazione delle angiosperme?",
+    "suggestion": "Due nuclei spermatici, due destinazioni.",
+    "options": [
+      "Due zigoti diploidi, da cui si sviluppano due embrioni gemelli",
+      "Uno zigote diploide e un endosperma triploide",
+      "Uno zigote triploide e un endosperma diploide"
+    ],
+    "correctIndex": 1,
+    "explanation": "Un nucleo spermatico feconda l'oosfera formando lo zigote diploide (2n); l'altro si unisce ai due nuclei polari formando l'endosperma triploide (3n), tessuto nutritivo del seme.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.31"
+  },
+  {
+    "id": "bot-p5-fill-endosperma-036",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "Il tessuto nutritivo triploide del seme delle angiosperme, formato dalla doppia fecondazione, si chiama ___.",
+    "answers": [["endosperma"]],
+    "suggestion": "Nasce dall'unione di un nucleo spermatico con i due nuclei polari.",
+    "explanation": "L'endosperma (3n) si forma dall'unione del secondo nucleo spermatico con i due nuclei polari.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.31"
+  },
+  {
+    "id": "bot-p5-tegumenti-037",
+    "topic": "botanica",
+    "question": "Che cosa originano i tegumenti esterni dell'ovulo e quelli dell'ovario dopo la fecondazione?",
+    "suggestion": "Uno riveste il seme, l'altro il frutto.",
+    "options": [
+      "I tegumenti dell'ovulo il rivestimento del seme, quelli dell'ovario i rivestimenti del frutto",
+      "I tegumenti dell'ovulo i rivestimenti del frutto, quelli dell'ovario il rivestimento del seme",
+      "Entrambi si dissolvono e vengono sostituiti dall'endosperma triploide in accrescimento"
+    ],
+    "correctIndex": 0,
+    "explanation": "I tegumenti esterni dell'ovulo danno origine al rivestimento del seme, quelli dell'ovario ai rivestimenti del frutto.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.31"
+  },
+  {
+    "id": "bot-p5-stimma-038",
+    "topic": "botanica",
+    "question": "Perché sullo stimma può attaccarsi un solo tipo di granulo pollinico?",
+    "suggestion": "Lo stimma è avvolto da sostanze particolari.",
+    "options": [
+      "Perché è avvolto da sostanze appiccicose, lipidi e proteine specifiche",
+      "Perché è rivestito di cuticola cerosa che respinge il polline estraneo",
+      "Perché il polline estraneo viene distrutto dalle cellule antipodali"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lo stimma è avvolto da sostanze appiccicose, lipidi e proteine specifiche che permettono l'attacco di un solo tipo di granulo pollinico.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.31"
+  },
+  {
+    "id": "bot-p5-anemocoria-039",
+    "topic": "botanica",
+    "question": "Come si chiama la dispersione dei frutti tramite il vento?",
+    "suggestion": "'Anemos' = vento.",
+    "options": [
+      "Zoocoria per ingestione",
+      "Idrocoria",
+      "Autocoria",
+      "Anemocoria"
+    ],
+    "correctIndex": 3,
+    "explanation": "Anemocoria: vento; idrocoria: acqua; zoocoria: animali; autocoria: disseminazione attiva per deiscenza o caduta.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.31"
+  },
+  {
+    "id": "bot-p5-autocoria-040",
+    "topic": "botanica",
+    "question": "In che cosa consiste l'autocoria?",
+    "suggestion": "La pianta fa da sé.",
+    "options": [
+      "Nella dispersione dei semi galleggianti da parte dell'acqua",
+      "Nella disseminazione attiva per deiscenza o caduta del frutto",
+      "Nel trasporto dei semi nel manto o nell'intestino degli animali"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'autocoria è la disseminazione attiva o autodisseminazione, per deiscenza (apertura spontanea del frutto) o caduta.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.31"
+  },
+  {
+    "id": "bot-p5-coevoluzione-fiori-041",
+    "topic": "botanica",
+    "question": "Che cosa spiega spesso le linee evolutive dei fiori?",
+    "suggestion": "Forma, odore e pigmenti servono a richiamare qualcuno.",
+    "options": [
+      "La competizione con le gimnosperme per la luce",
+      "La coevoluzione con gli insetti impollinatori",
+      "L'adattamento all'impollinazione esclusivamente anemofila"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le linee evolutive fiorali sono spesso dovute alla coevoluzione con gli insetti impollinatori: i fiori sviluppano forma, odore e pigmenti per richiamarli, gli insetti parti del corpo e comportamenti adatti.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.31"
+  },
+  {
+    "id": "bot-p5-ephedra-042",
+    "topic": "botanica",
+    "question": "A quale phylum di gimnosperme appartiene Ephedra, arbusto privo di foglie dei climi mediterranei?",
+    "suggestion": "Ha organi maschili con sporangi simili a stami.",
+    "options": [
+      "Cycadophyta",
+      "Ginkgophyta",
+      "Gnetophyta",
+      "Coniferophyta"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ephedra appartiene alle Gnetophyta: arbusti privi di foglie con organi maschili a forma di cono e sporangi simili a stami.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.29"
+  }
+]

@@ -1,0 +1,504 @@
+[
+  {
+    "id": "bot-p6-opisthokonta-001",
+    "topic": "botanica",
+    "question": "In quale supergruppo sono classificati i funghi, e a quali organismi sono vicini?",
+    "suggestion": "Sono più vicini a noi che alle piante.",
+    "options": [
+      "Archaeplastida, vicini alle alghe verdi e alle piante",
+      "Opisthokonta, molto vicini agli animali",
+      "Cromoalveolata, vicini a diatomee e alghe brune"
+    ],
+    "correctIndex": 1,
+    "explanation": "I funghi sono classificati nel supergruppo Opisthokonta, molto vicino agli animali; si pensa derivino da protisti ameboidi (genere Nuclearia).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.31"
+  },
+  {
+    "id": "bot-p6-eterotrofi-002",
+    "topic": "botanica",
+    "question": "Quale caratteristica accomuna tutti i funghi?",
+    "suggestion": "Non hanno cloroplasti.",
+    "options": [
+      "Sono tutti eterotrofi",
+      "Sono tutti unicellulari",
+      "Sono tutti parassiti delle piante"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tutti i funghi sono eterotrofi e non eseguono la fotosintesi; possono essere uni- o pluricellulari e saprofiti, parassiti o simbionti.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.32"
+  },
+  {
+    "id": "bot-p6-chitina-003",
+    "topic": "botanica",
+    "question": "Di che cosa è composta la parete cellulare dei funghi?",
+    "suggestion": "È lo stesso polisaccaride dell'esoscheletro degli insetti.",
+    "options": [
+      "Di cellulosa e pectine",
+      "Di peptidoglicano",
+      "Di chitina e glucani"
+    ],
+    "correctIndex": 2,
+    "explanation": "La parete dei funghi è di chitina, polisaccaride molto resistente, e glucani; la sua composizione è utile per la classificazione.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.32"
+  },
+  {
+    "id": "bot-p6-riserva-004",
+    "topic": "botanica",
+    "question": "Qual è il principale metabolita di riserva dei funghi?",
+    "suggestion": "È lo stesso degli animali.",
+    "options": [
+      "L'amido",
+      "Il glicogeno",
+      "Il mannitolo",
+      "Il paramilon"
+    ],
+    "correctIndex": 1,
+    "explanation": "Il glicogeno è il principale metabolita di riserva dei funghi, assieme a glicerolo e altri lipidi.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.32"
+  },
+  {
+    "id": "bot-p6-fill-dicarion-005",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "Una cellula fungina con due nuclei distinti si chiama ___.",
+    "answers": [["dicarion", "dikarion", "dicarionte"]],
+    "suggestion": "'Di-' = due, 'karyon' = nucleo.",
+    "explanation": "Il dicarion è una cellula con due nuclei distinti (n + n), tipica della fase dicariotica dei Dikarya.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.32"
+  },
+  {
+    "id": "bot-p6-cenocitici-006",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza i funghi cenocitici?",
+    "suggestion": "Le ife non hanno setti.",
+    "options": [
+      "Sono unicellulari, uninucleati e microscopici",
+      "Hanno cellule uninucleate separate da setti che si uniscono a formare le ife tricali",
+      "Hanno una cellula filamentosa ramificata con più nuclei in un citoplasma comune"
+    ],
+    "correctIndex": 2,
+    "explanation": "I funghi cenocitici hanno organizzazione sifonale: una cellula filamentosa ramificata con più nuclei che condividono lo stesso citoplasma (ife non settate). Monocentrici: unicellulari; tricali: cellule uninucleate separate da setti.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.32"
+  },
+  {
+    "id": "bot-p6-fill-micelio-007",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "Lo pseudotessuto formato dall'unione delle ife in un groviglio si chiama ___.",
+    "answers": [["micelio"]],
+    "suggestion": "Nei funghi tricali può essere primario, secondario o terziario.",
+    "explanation": "L'unione delle ife forma il micelio; nei funghi tricali si distinguono un micelio primario sotterraneo e uno secondario (talvolta terziario) che forma il corpo fruttifero.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.32"
+  },
+  {
+    "id": "bot-p6-dimorfici-008",
+    "topic": "botanica",
+    "question": "Che cosa sono i funghi dimorfici?",
+    "suggestion": "Alcuni lieviti ne sono un esempio.",
+    "options": [
+      "Funghi che esistono sia in forma unicellulare sia filamentosa a seconda dell'ambiente",
+      "Funghi che producono due tipi di spore, una sessuale e una asessuale",
+      "Funghi che vivono in simbiosi contemporaneamente sia con alghe verdi sia con cianobatteri"
+    ],
+    "correctIndex": 0,
+    "explanation": "I funghi dimorfici esistono sia in forma unicellulare sia filamentosa e cambiano aspetto a seconda degli stimoli ambientali: alcuni lieviti, con buon nutrimento d'azoto, diventano pseudoife.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.32"
+  },
+  {
+    "id": "bot-p6-digestione-esterna-009",
+    "topic": "botanica",
+    "question": "Come si nutrono i funghi?",
+    "suggestion": "La digestione avviene fuori dalla cellula.",
+    "options": [
+      "Secernono esoenzimi che digeriscono la sostanza organica e poi assorbono i nutrienti",
+      "Inglobano particelle di cibo per fagocitosi e le digeriscono all'interno dei loro vacuoli digestivi",
+      "Producono zuccheri per fotosintesi nelle ife esposte alla luce"
+    ],
+    "correctIndex": 0,
+    "explanation": "La demolizione della sostanza organica avviene all'esterno: il fungo secerne esoenzimi che la digeriscono e poi assorbe i nutrienti per osmosi.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.32"
+  },
+  {
+    "id": "bot-p6-saprofiti-010",
+    "topic": "botanica",
+    "question": "Quale ruolo ecologico hanno i funghi saprofiti?",
+    "suggestion": "Si nutrono di sostanza organica morta.",
+    "options": [
+      "Riciclano azoto e carbonio e contribuiscono alla sintesi dell'humus",
+      "Fissano l'azoto atmosferico all'interno delle radici delle leguminose",
+      "Producono la maggior parte dell'ossigeno atmosferico per fotosintesi"
+    ],
+    "correctIndex": 0,
+    "explanation": "I saprofiti si nutrono di sostanza organica morta nel terreno, spesso con i batteri; sono responsabili del riciclo di N e C e della sintesi dell'humus.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.32"
+  },
+  {
+    "id": "bot-p6-austori-011",
+    "topic": "botanica",
+    "question": "Che cosa sono gli austori dei funghi parassiti?",
+    "suggestion": "Sono ife specializzate a contatto con l'ospite.",
+    "options": [
+      "Ife simili a radici che si aggrappano al substrato in decomposizione",
+      "Mantelli di micelio che avvolgono esternamente le radici delle piante vascolari",
+      "Estroflessioni a contatto con la cellula ospite per assorbirne i nutrienti"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gli austori sono estroflessioni delle ife dei parassiti a contatto con la cellula ospite, per assorbirne i nutrienti; le ife simili a radici sono i rizoidi dei saprofiti.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.33"
+  },
+  {
+    "id": "bot-p6-ectomicorrize-012",
+    "topic": "botanica",
+    "question": "Che cosa distingue le ectomicorrize dalle endomicorrize?",
+    "suggestion": "'Ecto-' = fuori.",
+    "options": [
+      "Nelle ectomicorrize il micelio forma un mantello esterno sulla radice",
+      "Nelle ectomicorrize il micelio penetra all'interno delle singole cellule radicali",
+      "Le ectomicorrize si formano solo tra funghi e alghe verdi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nelle ectomicorrize il micelio forma un mantello esterno sulla superficie della radice; nelle endomicorrize penetra all'interno, tramite invaginazioni della membrana delle cellule radicali.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.33"
+  },
+  {
+    "id": "bot-p6-conidi-013",
+    "topic": "botanica",
+    "question": "Come si chiamano le spore non flagellate prodotte in ife speciali dette conidi, tipiche delle muffe?",
+    "suggestion": "Sono prodotte 'fuori' dagli sporangi.",
+    "options": [
+      "Zoospore",
+      "Endospore",
+      "Esospore",
+      "Ascospore"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le spore non flagellate si dicono endospore se prodotte in sporangi, esospore se prodotte in conidi (tipiche delle muffe); le zoospore sono flagellate.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.33"
+  },
+  {
+    "id": "bot-p6-ciclo-aplonte-014",
+    "topic": "botanica",
+    "question": "Che tipo di ciclo prevede la riproduzione sessuale dei funghi?",
+    "suggestion": "Lo zigote va subito incontro a meiosi.",
+    "options": [
+      "Un ciclo diplonte, con meiosi gametica",
+      "Un ciclo aplodiplonte, con alternanza di generazioni",
+      "Un ciclo aplonte, con meiosi dello zigote"
+    ],
+    "correctIndex": 2,
+    "explanation": "La riproduzione sessuale dei funghi prevede un ciclo aplonte: lo zigote va incontro a meiosi producendo cellule aploidi e un organismo aploide.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.33"
+  },
+  {
+    "id": "bot-p6-dikarya-015",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza la gamia nei Dikarya (Basidiomiceti e Ascomiceti)?",
+    "suggestion": "Le due fasi della gamia non avvengono insieme.",
+    "options": [
+      "La cariogamia è rallentata e non avviene insieme alla plasmogamia",
+      "La plasmogamia avviene solo dopo la cariogamia, con gameti flagellati",
+      "Non avviene mai la cariogamia e il ciclo resta sempre aploide"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nei Dikarya la cariogamia è rallentata e non avviene in contemporanea alla plasmogamia: si forma così un micelio dicariotico (n + n).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf pp.33-34"
+  },
+  {
+    "id": "bot-p6-somatogamia-016",
+    "topic": "botanica",
+    "question": "Che cos'è la somatogamia, tipica dei basidiomiceti?",
+    "suggestion": "Non si formano gametangi.",
+    "options": [
+      "L'unione di gameti flagellati liberati nell'acqua dolce o marina",
+      "Il contatto tra due gametangi di dimensioni diverse",
+      "L'unione di ife somatiche vegetative senza gametangi"
+    ],
+    "correctIndex": 2,
+    "explanation": "La somatogamia, tipica dei basidiomiceti, è l'unione di ife somatiche vegetative senza formazione di gametangi. La gametogamia con gameti flagellati è dei funghi acquatici; la gametangiogamia dei funghi terrestri.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.33"
+  },
+  {
+    "id": "bot-p6-zigote-unica-fase-017",
+    "topic": "botanica",
+    "question": "Nel ciclo aplodicariotico dei funghi, qual è l'unica fase diploide?",
+    "suggestion": "Si divide subito per meiosi.",
+    "options": [
+      "Il micelio secondario",
+      "Lo zigote",
+      "Il corpo fruttifero",
+      "Il micelio primario"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'unica fase diploide del ciclo aplodicariotico è lo zigote, che si divide subito per meiosi producendo meiospore aploidi; il micelio secondario è dicariotico (n + n).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.34"
+  },
+  {
+    "id": "bot-p6-aschi-018",
+    "topic": "botanica",
+    "question": "Quante ascospore contiene di norma un asco?",
+    "suggestion": "È il doppio delle basidiospore di un basidio.",
+    "options": [
+      "4",
+      "2",
+      "16",
+      "8"
+    ],
+    "correctIndex": 3,
+    "explanation": "Gli aschi, strutture a sacco degli Ascomiceti, contengono di norma 8 ascospore; il basidio porta 4 basidiospore.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.34"
+  },
+  {
+    "id": "bot-p6-zygomycota-019",
+    "topic": "botanica",
+    "question": "Da che cosa prende il nome il phylum Zygomycota?",
+    "suggestion": "Si forma dopo la cariogamia.",
+    "options": [
+      "Dalla zigospora che si forma dopo la cariogamia",
+      "Dalla forma a zigzag delle ife cenocitiche",
+      "Dagli zoospori flagellati liberati direttamente in acqua"
+    ],
+    "correctIndex": 0,
+    "explanation": "Negli Zygomycota due miceli + e − si fondono (plasmogamia) e poi avviene la cariogamia, con la formazione di una zigospora, da cui il nome del phylum.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.34"
+  },
+  {
+    "id": "bot-p6-muffa-pane-020",
+    "topic": "botanica",
+    "question": "Quale phylum corrisponde all'aspetto di muffa bianca o nera del pane e della frutta?",
+    "suggestion": "Hanno ife cenocitiche senza setti.",
+    "options": [
+      "Basidiomycota",
+      "Zygomycota",
+      "Glomeromycota"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gli Zygomycota, con ife multinucleate cenocitiche, hanno l'aspetto della muffa bianca o nera del pane e della frutta. Le muffe verdi (Penicillium) sono Deuteromycota.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.34"
+  },
+  {
+    "id": "bot-p6-ascocarpi-021",
+    "topic": "botanica",
+    "question": "Come si chiama l'ascocarpo a coppa aperta?",
+    "suggestion": "Il cleistotecio è sferico, il peritecio a fiasco.",
+    "options": [
+      "Cleistotecio",
+      "Peritecio",
+      "Apotecio"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ascocarpi: cleistotecio (sferico), peritecio ostiolato (a fiasco con apertura), apotecio (a coppa aperta), a gambo (Morchella).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf pp.34-35"
+  },
+  {
+    "id": "bot-p6-deuteromycota-022",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza i Deuteromycota, come Penicillium?",
+    "suggestion": "Manca la riproduzione sessuale.",
+    "options": [
+      "Sono ascomiceti che si riproducono solo asessualmente",
+      "Sono basidiomiceti con corpo fruttifero a mensola privo di gambo",
+      "Sono zigomiceti con ife cenocitiche e zigospore"
+    ],
+    "correctIndex": 0,
+    "explanation": "I Deuteromycota sono ascomiceti che si riproducono solo asessualmente, con spore formate per mitosi nei conidi; sono le muffe verdi come Penicillium.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.35"
+  },
+  {
+    "id": "bot-p6-basidio-023",
+    "topic": "botanica",
+    "question": "Che cos'è il basidio, da cui prendono il nome i Basidiomycota?",
+    "suggestion": "Ha forma a clava.",
+    "options": [
+      "Una struttura a clava contenente le basidiospore",
+      "Una struttura a sacco contenente 8 ascospore",
+      "Un setto a ciambella con dolipori e parentesomi nelle ife settate"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il basidio è una struttura a clava contenente le meiospore dette basidiospore (di norma 4). La struttura a sacco con 8 ascospore è l'asco.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.35"
+  },
+  {
+    "id": "bot-p6-basidio-ciclo-024",
+    "topic": "botanica",
+    "question": "Nel ciclo di un basidiomicete, che cosa avviene nel giovane basidio dopo la cariogamia?",
+    "suggestion": "Il basidio è diploide.",
+    "options": [
+      "Va incontro a meiosi formando 4 basidiospore",
+      "Si fonde con un'ifa di diversa categoria sessuale",
+      "Produce conidi per mitosi in condizioni sfavorevoli"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dopo la cariogamia il giovane basidio (2n) va incontro a meiosi e forma 4 basidiospore (n), che germinando originano un micelio primario monocariotico.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.35"
+  },
+  {
+    "id": "bot-p6-imenoforo-025",
+    "topic": "botanica",
+    "question": "Nel corpo fruttifero di un basidiomicete, che cos'è l'imenoforo?",
+    "suggestion": "Porta i basidi.",
+    "options": [
+      "Il velo universale che si rompe durante la crescita del gambo",
+      "Il disco superiore con orlo, ornamenti e pellicola",
+      "La parte che porta i basidi, a tubuli, lamelle o aghi"
+    ],
+    "correctIndex": 2,
+    "explanation": "L'imenoforo è la parte che porta i basidi e può essere formato da tubuli, lamelle o aghi; il cappello è il disco superiore, il velo universale si rompe durante la crescita.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.35"
+  },
+  {
+    "id": "bot-p6-licheni-simbiosi-026",
+    "topic": "botanica",
+    "question": "Da quale simbiosi derivano la maggior parte dei licheni?",
+    "suggestion": "Solo l'8% coinvolge cianobatteri.",
+    "options": [
+      "Tra ascomiceti e alghe verdi unicellulari",
+      "Tra basidiomiceti e muschi delle zone più umide",
+      "Tra zigomiceti e cianobatteri"
+    ],
+    "correctIndex": 0,
+    "explanation": "I licheni derivano da una simbiosi mutualistica tra ascomiceti e un'alga unicellulare coccoide (generalmente Chlorophyta) o un cianobatterio; solo l'8% coinvolge cianobatteri.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.35"
+  },
+  {
+    "id": "bot-p6-mutualismo-027",
+    "topic": "botanica",
+    "question": "Che cosa ottiene l'alga dalla simbiosi lichenica?",
+    "suggestion": "Il micelio la avvolge.",
+    "options": [
+      "I fotosintati prodotti dal fungo",
+      "La capacità di fissare l'azoto atmosferico",
+      "Protezione dal dissecamento e dai raggi UV"
+    ],
+    "correctIndex": 2,
+    "explanation": "Il fungo ricava i fotosintati dall'alga; l'alga, protetta dal micelio, si insedia su substrati poveri d'acqua resistendo al dissecamento e ai raggi UV.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.35"
+  },
+  {
+    "id": "bot-p6-tallo-eterogeneo-028",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza un tallo lichenico eterogeneo?",
+    "suggestion": "È stratificato.",
+    "options": [
+      "Un'alternanza uniforme di ife e alghe in tutto lo spessore",
+      "Una struttura a strati: cortice superiore, midollo e cortice inferiore",
+      "Un'unica lamina bidimensionale completamente aderente al substrato roccioso"
+    ],
+    "correctIndex": 1,
+    "explanation": "Il tallo eterogeneo è stratificato: cortice superiore di ife fitte, midollo di ife lasse attorno all'alga e cortice inferiore per aderire al substrato; nel tallo omogeneo l'alternanza è uniforme.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.36"
+  },
+  {
+    "id": "bot-p6-fruticosi-029",
+    "topic": "botanica",
+    "question": "Come si presenta un tallo lichenico fruticoso?",
+    "suggestion": "Aderisce al substrato in un solo punto.",
+    "options": [
+      "Eretto e ramificato",
+      "Completamente aderente al substrato",
+      "Lamellare con rizine in pochi punti"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fruticoso: eretto e ramificato, aderisce in un solo punto; crostoso: completamente aderente; foglioso: aderente in pochi punti tramite rizine.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.36"
+  },
+  {
+    "id": "bot-p6-fill-soredi-030",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "Le strutture di riproduzione asessuata dei licheni, gomitoli di ife con alghe o cianobatteri, si chiamano ___.",
+    "answers": [["soredi", "soredio"]],
+    "suggestion": "Si distaccano dal tallo e ne formano uno nuovo.",
+    "explanation": "La riproduzione asessuata dei licheni prevede il distacco di soredi; quella sessuata coinvolge solo il fungo, tramite apoteci.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.36"
+  },
+  {
+    "id": "bot-p6-bioindicatori-031",
+    "topic": "botanica",
+    "question": "Perché i licheni sono usati come bioindicatori della qualità dell'aria?",
+    "suggestion": "Pensa alla loro sensibilità.",
+    "options": [
+      "Perché crescono più rapidamente nelle zone più inquinate",
+      "Perché sono molto sensibili all'inquinamento",
+      "Perché producono ossigeno solo in aria pulita"
+    ],
+    "correctIndex": 1,
+    "explanation": "I licheni sono molto sensibili all'inquinamento: numero e tipologie presenti su un substrato indicano il grado di purezza o inquinamento dell'aria. Sono anche bioaccumulatori.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.36"
+  },
+  {
+    "id": "bot-p6-bioaccumulatori-032",
+    "topic": "botanica",
+    "question": "Che cosa significa che i licheni sono bioaccumulatori?",
+    "suggestion": "Conservano nel tempo qualcosa che viene dall'aria.",
+    "options": [
+      "Che accumulano nel tempo inquinanti atmosferici come metalli pesanti",
+      "Che accumulano grandi riserve di amido per sopravvivere ai lunghi inverni",
+      "Che accumulano azoto atmosferico e lo cedono alle piante vicine"
+    ],
+    "correctIndex": 0,
+    "explanation": "I licheni accumulano nel tempo inquinanti atmosferici e sostanze dannose (metalli pesanti, idrocarburi, ozono), utili per analizzarne le concentrazioni.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.36"
+  },
+  {
+    "id": "bot-p6-pionieri-033",
+    "topic": "botanica",
+    "question": "Perché i licheni sono considerate specie pioniere?",
+    "suggestion": "Pensa agli ambienti ostili.",
+    "options": [
+      "Perché si insediano anche in ambienti ostili riuscendo a fotosintetizzare",
+      "Perché sono stati in assoluto i primi organismi viventi comparsi sulla Terra",
+      "Perché vivono esclusivamente su suoli già ricchi di humus"
+    ],
+    "correctIndex": 0,
+    "explanation": "I licheni si insediano anche in ambienti ostili, con temperature bassissime, riuscendo a svolgere la fotosintesi: sono specie pioniere.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.36"
+  },
+  {
+    "id": "bot-p6-funghi-importanza-034",
+    "topic": "botanica",
+    "question": "Quale ruolo ecologico fondamentale hanno i funghi?",
+    "suggestion": "Pensa alla materia organica morta.",
+    "options": [
+      "Sono i principali produttori primari di sostanza organica negli ecosistemi terrestri",
+      "Decompongono i composti organici liberando CO₂ e restituendo azoto al suolo",
+      "Fissano direttamente l'azoto dell'aria nelle foglie delle piante"
+    ],
+    "correctIndex": 1,
+    "explanation": "I funghi sono responsabili della decomposizione dei composti organici: rilasciano CO₂ nell'atmosfera e consentono il ritorno nel suolo di sostanze azotate.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.32"
+  }
+]

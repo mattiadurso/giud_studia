@@ -1,0 +1,499 @@
+[
+  {
+    "id": "bot-p1-sistematica-001",
+    "topic": "botanica",
+    "question": "Qual è l'obiettivo della sistematica?",
+    "suggestion": "Pensa a uno schema ramificato che rappresenta la discendenza.",
+    "options": [
+      "Attribuire a ogni specie un nome latino secondo le regole del codice internazionale",
+      "Ricostruire i rami dell'albero filogenetico",
+      "Riconoscere una specie già classificata assegnandole il nome corretto"
+    ],
+    "correctIndex": 1,
+    "explanation": "La sistematica studia la diversità e la sua storia evolutiva, con l'obiettivo di ricostruire tutti i rami dell'albero filogenetico. Denominazione e identificazione sono invece compiti della tassonomia.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.1"
+  },
+  {
+    "id": "bot-p1-tassonomia-compiti-002",
+    "topic": "botanica",
+    "question": "Nella tassonomia, che cosa si intende per identificazione?",
+    "suggestion": "La specie in questione è già stata descritta.",
+    "options": [
+      "L'attribuzione di un nome nuovo a una specie mai descritta prima",
+      "L'inserimento della specie in un sistema gerarchico di gruppi più o meno ampi",
+      "Il riconoscimento di una specie già classificata, con il nome corretto"
+    ],
+    "correctIndex": 2,
+    "explanation": "Identificazione: riconoscere una specie già classificata assegnandole il nome corretto. Denominazione: attribuire il nome. Classificazione: inserire la specie in un sistema gerarchico.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.2"
+  },
+  {
+    "id": "bot-p1-specie-vegetali-003",
+    "topic": "botanica",
+    "question": "Perché nei vegetali il concetto di specie biologica va completato con quello geografico ed evolutivo?",
+    "suggestion": "Pensa a che cosa fanno le piante che negli animali è raro: ibridi fertili, apomissia.",
+    "options": [
+      "Perché nelle piante l'isolamento riproduttivo da solo non basta a delimitare le specie",
+      "Perché le piante non si riproducono mai sessualmente e quindi non sono isolabili",
+      "Perché il concetto biologico di specie vale soltanto per gli organismi unicellulari e coloniali"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il concetto di specie biologica si basa sull'isolamento riproduttivo; nei vegetali, dove esistono ibridi fertili, introgressione e apomissia, va completato con il concetto geografico (distribuzione) ed evolutivo (linea evolutiva).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf pp.2-3"
+  },
+  {
+    "id": "bot-p1-interscambiabilita-004",
+    "topic": "botanica",
+    "question": "Che cosa si intende per interscambiabilità demografica tra individui della stessa specie?",
+    "suggestion": "Riguarda il ruolo nell'ambiente, non i geni.",
+    "options": [
+      "La capacità di scambiarsi geni attraverso la riproduzione",
+      "La condivisione degli stessi adattamenti morfologici all'ambiente in cui vivono",
+      "La condivisione della stessa nicchia ecologica e dello stesso habitat"
+    ],
+    "correctIndex": 2,
+    "explanation": "Interscambiabilità genetica: scambio di geni; demografica: stessa nicchia ecologica e stesso habitat; adattativa: stessi adattamenti all'ambiente.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.2"
+  },
+  {
+    "id": "bot-p1-adattazionismo-005",
+    "topic": "botanica",
+    "question": "Su quali due elementi si basa essenzialmente l'adattazionismo?",
+    "suggestion": "Uno fornisce la materia prima, l'altro la 'scelta'.",
+    "options": [
+      "Variabilità genetica e selezione naturale",
+      "Deriva genica e flusso genico tra popolazioni",
+      "Poliploidia e ibridazione tra specie diverse"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'adattazionismo interpreta l'evoluzione come adattamento all'ambiente e si basa su variabilità genetica e selezione naturale, che porta alla sopravvivenza del più adatto.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.2"
+  },
+  {
+    "id": "bot-p1-coevoluzione-006",
+    "topic": "botanica",
+    "question": "Perché lo sviluppo delle angiosperme e degli insetti pronubi è un esempio di coevoluzione?",
+    "suggestion": "Coevoluzione non è sinonimo di simbiosi.",
+    "options": [
+      "Perché i due gruppi vivono in una relazione stretta e duratura all'interno dello stesso organismo",
+      "Perché il processo evolutivo ha coinvolto simultaneamente specie tra loro collegate",
+      "Perché gli insetti si sono evoluti molto prima dei fiori e li hanno poi selezionati da soli"
+    ],
+    "correctIndex": 1,
+    "explanation": "La coevoluzione è un processo evolutivo che coinvolge simultaneamente specie collegate: gli insetti pronubi hanno favorito l'impollinazione incrociata e la sopravvivenza degli individui con fiori più adatti. Non va confusa con la simbiosi.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.2"
+  },
+  {
+    "id": "bot-p1-anagenesi-007",
+    "topic": "botanica",
+    "question": "Che cosa distingue l'anagenesi dalla cladogenesi?",
+    "suggestion": "Conta il numero di specie alla fine del processo.",
+    "options": [
+      "Nell'anagenesi A si trasforma in B senza aumento di specie, nella cladogenesi il numero cresce",
+      "Nell'anagenesi una specie origina più specie diverse, nella cladogenesi si trasforma gradualmente in un'altra",
+      "Anagenesi e cladogenesi producono entrambe un aumento del numero di specie"
+    ],
+    "correctIndex": 0,
+    "explanation": "Anagenesi: cambio progressivo di A in B, senza aumento numerico. Cladogenesi: A rimane A ma si origina anche B, con un guadagno numerico.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.2"
+  },
+  {
+    "id": "bot-p1-fill-cladogenesi-008",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "La modalità di speciazione in cui una specie origina più specie, con un guadagno numerico, si chiama ___.",
+    "answers": [["cladogenesi"]],
+    "suggestion": "Dal greco 'klados', ramo.",
+    "explanation": "Nella cladogenesi A rimane A ma nel mezzo si sviluppa B: il numero di specie aumenta.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.2"
+  },
+  {
+    "id": "bot-p1-collo-bottiglia-009",
+    "topic": "botanica",
+    "question": "Che cosa sono il collo di bottiglia e l'effetto del fondatore?",
+    "suggestion": "Sono casi particolari di un meccanismo casuale della microevoluzione.",
+    "options": [
+      "Due forme di flusso genico tra popolazioni vicine",
+      "Due tipi di speciazione allopatrica per isolamento geografico",
+      "Due casi di deriva genica con perdita di variabilità"
+    ],
+    "correctIndex": 2,
+    "explanation": "Entrambi rientrano nella deriva genica: il collo di bottiglia è una forte riduzione numerica della popolazione, l'effetto del fondatore la perdita di variabilità quando pochi individui fondano una nuova popolazione.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.3"
+  },
+  {
+    "id": "bot-p1-simpatrica-010",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza la speciazione simpatrica?",
+    "suggestion": "'Sim-patrica': nella stessa patria.",
+    "options": [
+      "È dovuta a isolamento geografico o ecologico tra popolazioni",
+      "È dovuta alla deriva genica in popolazioni molto numerose e geograficamente isolate",
+      "È dovuta a isolamento riproduttivo senza separazione geografica"
+    ],
+    "correctIndex": 2,
+    "explanation": "La speciazione simpatrica è dovuta a isolamento riproduttivo senza separazione geografica; quella allopatrica a isolamento geografico o ecologico. Nelle piante l'isolamento riproduttivo può dipendere da terreno, tempi di fioritura e morfologia dell'ovario.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.3"
+  },
+  {
+    "id": "bot-p1-ibridi-fertili-011",
+    "topic": "botanica",
+    "question": "Quale caratteristica dei vegetali è illustrata da Platanus × hybrida?",
+    "suggestion": "Nasce da Platanus occidentalis e Platanus orientalis.",
+    "options": [
+      "L'apomissia",
+      "L'autopoliploidia per mancata disgiunzione",
+      "L'introgressione in una specie ricevente",
+      "La formazione di ibridi stabili e fertili"
+    ],
+    "correctIndex": 3,
+    "explanation": "Platanus × hybrida, nato dall'incrocio di P. occidentalis e P. orientalis, è un ibrido stabile e fertile, cosa che negli animali normalmente non accade.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.3"
+  },
+  {
+    "id": "bot-p1-allopoliploidia-012",
+    "topic": "botanica",
+    "question": "Quando si parla di allopoliploidia?",
+    "suggestion": "'Allo-' significa 'altro, diverso'.",
+    "options": [
+      "Quando i corredi cromosomici coinvolti appartengono a specie diverse",
+      "Quando tutti i corredi cromosomici coinvolti appartengono alla stessa specie",
+      "Quando l'ovulo si sviluppa senza fecondazione in condizioni particolari"
+    ],
+    "correctIndex": 0,
+    "explanation": "Allopoliploidia: corredi di specie diverse; autopoliploidia: corredi della stessa specie. Lo sviluppo dell'ovulo senza fecondazione è l'apomissia.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.3"
+  },
+  {
+    "id": "bot-p1-poliploidia-meccanismo-013",
+    "topic": "botanica",
+    "question": "Come si origina, secondo la dispensa, un individuo poliploide 4n?",
+    "suggestion": "Qualcosa non si separa durante la meiosi.",
+    "options": [
+      "Dall'unione di due gameti n con successiva duplicazione del DNA nello zigote",
+      "Dalla fusione di due zigoti 2n nell'ovario della pianta madre",
+      "Dalla mancata disgiunzione in meiosi, che produce gameti 2n che si uniscono"
+    ],
+    "correctIndex": 2,
+    "explanation": "Durante la meiosi non avviene la disgiunzione dei cromatidi fratelli: si ottengono gameti 2n che, unendosi, formano un individuo 4n. La poliploidia garantisce molta variabilità e capacità di adattamento.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.3"
+  },
+  {
+    "id": "bot-p1-fill-apomissia-014",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "La capacità di alcune specie di sviluppare l'ovulo senza fecondazione si chiama ___.",
+    "answers": [["apomissia", "apomixia"]],
+    "suggestion": "Significa 'senza gamia'.",
+    "explanation": "L'apomissia è lo sviluppo virginale dell'ovulo, senza unione dei gameti; l'autogamia è invece l'autofecondazione.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.3"
+  },
+  {
+    "id": "bot-p1-introgressione-015",
+    "topic": "botanica",
+    "question": "In che cosa consiste l'introgressione?",
+    "suggestion": "C'è una specie detta 'ricevente'.",
+    "options": [
+      "Nell'integrazione di geni di un'altra specie tramite incroci poco frequenti",
+      "Nell'aumento del numero di cromosomi rispetto al normale assetto diploide 2n",
+      "Nell'autofecondazione tra gameti prodotti dallo stesso individuo"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'introgressione è un incrocio tra specie poco frequente che contribuisce a integrare geni 'ibridi' in un'altra specie, detta ricevente; è presente anche negli animali.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.3"
+  },
+  {
+    "id": "bot-p1-linneo-artificiale-016",
+    "topic": "botanica",
+    "question": "Perché il sistema di classificazione di Linneo è detto artificiale?",
+    "suggestion": "Pensa a quanti caratteri prendeva in considerazione.",
+    "options": [
+      "Perché classificava gli organismi in base a uno o pochi caratteri",
+      "Perché si basava sulle relazioni evolutive ricostruite con dati molecolari",
+      "Perché distingueva le piante soltanto secondo il loro habitus naturale"
+    ],
+    "correctIndex": 0,
+    "explanation": "Linneo propose un metodo univoco basato su un sistema artificiale, che classificava gli organismi in base a uno o pochi caratteri. L'habitus era il criterio di Teofrasto; le relazioni evolutive sono la base dell'approccio filogenetico.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.3"
+  },
+  {
+    "id": "bot-p1-teofrasto-017",
+    "topic": "botanica",
+    "question": "Su quale base Teofrasto classificò le piante?",
+    "suggestion": "Visse nel 370 a.C., molto prima di Linneo.",
+    "options": [
+      "Sul numero di stami e pistilli del fiore",
+      "Sulla forma, cioè sull'habitus naturale",
+      "Sulle relazioni evolutive tra le specie"
+    ],
+    "correctIndex": 1,
+    "explanation": "Teofrasto (370 a.C.) classificò le piante sulla base della forma, distinguendole secondo il loro habitus naturale, cioè aspetto generale e portamento.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.3"
+  },
+  {
+    "id": "bot-p1-omologhe-analoghe-018",
+    "topic": "botanica",
+    "question": "Le ali della libellula e dell'uccello sono un esempio di:",
+    "suggestion": "Stessa funzione, origine diversa.",
+    "options": [
+      "Strutture omologhe",
+      "Sinapomorfie condivise",
+      "Strutture analoghe",
+      "Caratteri plesiomorfi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le strutture analoghe hanno funzione simile ma origine diversa (ali di libellula e uccello); le omologhe hanno origine comune ma non necessariamente la stessa funzione (le modificazioni fogliari).",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.4"
+  },
+  {
+    "id": "bot-p1-omologhe-019",
+    "topic": "botanica",
+    "question": "Perché le modificazioni fogliari sono un esempio di strutture omologhe?",
+    "suggestion": "Le foglie trasformate svolgono funzioni diverse.",
+    "options": [
+      "Perché hanno origine comune ma non necessariamente funzione comune",
+      "Perché hanno funzione simile ma origine evolutiva del tutto diversa",
+      "Perché sono comparse indipendentemente in gruppi non imparentati"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le strutture omologhe hanno origine comune ma non necessariamente funzione comune, come le foglie trasformate per svolgere funzioni diverse.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.4"
+  },
+  {
+    "id": "bot-p1-sinapomorfia-020",
+    "topic": "botanica",
+    "question": "Come si chiama un carattere derivato condiviso da più specie?",
+    "suggestion": "È il tipo di carattere che indica una novità evolutiva comune.",
+    "options": [
+      "Simplesiomorfia",
+      "Plesiomorfia",
+      "Sinapomorfia",
+      "Analogia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Un carattere derivato (apomorfo) condiviso da più specie è una sinapomorfia; un carattere primitivo (plesiomorfo) condiviso è una simplesiomorfia.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.4"
+  },
+  {
+    "id": "bot-p1-plesiomorfo-021",
+    "topic": "botanica",
+    "question": "Quando un carattere si dice plesiomorfo?",
+    "suggestion": "È la condizione 'di partenza'.",
+    "options": [
+      "Quando indica una novità evolutiva comparsa in un gruppo",
+      "Quando non ha subito modificazioni rispetto alla condizione primitiva",
+      "Quando ha una funzione simile ma un'origine diversa in due gruppi non imparentati"
+    ],
+    "correctIndex": 1,
+    "explanation": "Un carattere plesiomorfo non ha subito modificazioni (condizione primitiva); un carattere apomorfo è derivato, cioè indica una novità evolutiva.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.4"
+  },
+  {
+    "id": "bot-p1-cladogramma-nodi-022",
+    "topic": "botanica",
+    "question": "In un cladogramma, che cosa rappresentano i nodi?",
+    "suggestion": "Sono i punti di ramificazione.",
+    "options": [
+      "I gruppi osservati oggi",
+      "Gli antenati comuni",
+      "Le specie estinte senza discendenti"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nei cladogrammi i nodi (punti di ramificazione) rappresentano gli antenati comuni, mentre i rami rappresentano i gruppi osservati.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.4"
+  },
+  {
+    "id": "bot-p1-parafiletico-023",
+    "topic": "botanica",
+    "question": "Che cos'è un gruppo parafiletico?",
+    "suggestion": "Mancano alcuni membri della famiglia.",
+    "options": [
+      "Un gruppo che comprende tutti i discendenti dello stesso antenato",
+      "Un gruppo che comprende i discendenti di più di un antenato comune diverso",
+      "Un gruppo che non comprende tutti i discendenti di un antenato comune"
+    ],
+    "correctIndex": 2,
+    "explanation": "Monofiletico: tutti i discendenti dello stesso antenato; parafiletico: non tutti i discendenti di uno stesso antenato; polifiletico: discendenti di più antenati.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.4"
+  },
+  {
+    "id": "bot-p1-taxa-ordine-024",
+    "topic": "botanica",
+    "question": "Qual è l'ordine corretto dei taxa dal più ampio al più ristretto?",
+    "suggestion": "La famiglia riunisce più generi.",
+    "options": [
+      "Dominio, regno, phylum, classe, ordine, famiglia, genere, specie",
+      "Regno, dominio, classe, phylum, famiglia, ordine, genere, specie",
+      "Dominio, regno, classe, phylum, ordine, genere, famiglia, specie"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dal più ampio al più ristretto: dominio, regno, phylum, classe, ordine, famiglia, genere, specie; ogni livello inferiore appartiene sempre a uno superiore.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.4"
+  },
+  {
+    "id": "bot-p1-cultivar-025",
+    "topic": "botanica",
+    "question": "Che cosa sono le cultivar?",
+    "suggestion": "Il nome deriva da 'cultivated variety'.",
+    "options": [
+      "Popolazioni naturali di una specie con caratteri distintivi propri",
+      "Individui che differiscono per caratteri di minima entità",
+      "Varietà coltivate, selezionate dall'uomo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le cultivar sono varietà coltivate selezionate dall'uomo; le sottospecie sono popolazioni con caratteri distintivi propri; le forme differiscono per caratteri di minima entità.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.5"
+  },
+  {
+    "id": "bot-p1-rosa-canina-026",
+    "topic": "botanica",
+    "question": "Nel nome Rosa canina L., che cosa indica «L.»?",
+    "suggestion": "Va sempre riportata l'iniziale di qualcuno.",
+    "options": [
+      "Il genere di appartenenza della specie",
+      "Linneo come autore del nome",
+      "La località in cui è conservato l'olotipo"
+    ],
+    "correctIndex": 1,
+    "explanation": "Rosa è il genere, canina la specie e «L.» indica Linneo come autore della nomenclatura in uso.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.5"
+  },
+  {
+    "id": "bot-p1-icn-027",
+    "topic": "botanica",
+    "question": "Perché dal 2011 il codice di nomenclatura botanica ICBN è stato rinominato ICN?",
+    "suggestion": "Guarda che cosa include oggi il nome completo.",
+    "options": [
+      "Perché comprende anche alghe e funghi",
+      "Perché si applica ormai anche agli animali",
+      "Perché ha abolito la nomenclatura binomia"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'ICN (International Code of Nomenclature for algae, fungi, and plants) ha sostituito l'ICBN perché comprende anche alghe e funghi.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.5"
+  },
+  {
+    "id": "bot-p1-fill-olotipo-028",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "L'organismo tipo conservato in un erbario ufficiale, su cui si basa la descrizione di una specie, si chiama ___.",
+    "answers": [["olotipo", "holotipo", "holotype"]],
+    "suggestion": "'Olo-' = tutto, intero.",
+    "explanation": "Il codice di nomenclatura basa le sue descrizioni sugli olotipi, organismi tipo conservati in un erbario ufficiale.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.5"
+  },
+  {
+    "id": "bot-p1-sinonimie-029",
+    "topic": "botanica",
+    "question": "Quando si verifica una sinonimia?",
+    "suggestion": "Ci sono più nomi per una cosa sola.",
+    "options": [
+      "Quando due specie diverse ricevono lo stesso nome",
+      "Quando una specie viene spostata in un genere diverso da quello originario",
+      "Quando la stessa specie ha due nomi diversi da autori differenti"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le sinonimie si verificano quando la stessa specie possiede due nomi diversi, attribuiti da autori differenti.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.5"
+  },
+  {
+    "id": "bot-p1-tre-domini-030",
+    "topic": "botanica",
+    "question": "Quali sono i tre domini in cui oggi si dividono i viventi?",
+    "suggestion": "Due di essi sono procarioti.",
+    "options": [
+      "Bacteria, Archaea ed Eukarya",
+      "Bacteria, Protista e Plantae",
+      "Archaea, Fungi ed Eukarya"
+    ],
+    "correctIndex": 0,
+    "explanation": "I viventi si dividono in Eukarya (eucarioti), Bacteria e Archaea (entrambi procarioti); la radice comune è LUCA.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf pp.5-6"
+  },
+  {
+    "id": "bot-p1-tallofite-031",
+    "topic": "botanica",
+    "question": "Che cosa distingue le tallofite dalle tracheofite?",
+    "suggestion": "Pensa a tessuti veri e pseudotessuti.",
+    "options": [
+      "Le tallofite hanno veri tessuti e cormo, le tracheofite solo pseudotessuti",
+      "Le tallofite hanno pseudotessuti, le tracheofite veri tessuti e un cormo",
+      "Le tallofite sono solo procarioti, le tracheofite solo eucarioti unicellulari"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le tallofite non hanno veri tessuti ma pseudotessuti; le tracheofite hanno veri tessuti che distinguono le parti del cormo (foglia, fusto, radice).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.6"
+  },
+  {
+    "id": "bot-p1-briofite-tallofite-032",
+    "topic": "botanica",
+    "question": "Nella suddivisione di convenienza della dispensa, in quale gruppo sono incluse le briofite?",
+    "suggestion": "Sono prive di vasi conduttori.",
+    "options": [
+      "Nelle tracheofite, insieme alle pteridofite",
+      "Nelle spermatofite, insieme alle gimnosperme",
+      "Nelle tallofite, insieme ad alghe e funghi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le tallofite comprendono Bacteria, Archaea e alcuni Eukarya: alghe, funghi e briofite (prive di vasi conduttori). Le tracheofite comprendono pteridofite e spermatofite.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.6"
+  },
+  {
+    "id": "bot-p1-fill-cormo-033",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "Il corpo vegetativo differenziato in foglia, fusto e radice si chiama ___.",
+    "answers": [["cormo"]],
+    "suggestion": "Le piante che lo possiedono si dicono cormofite.",
+    "explanation": "Il cormo è il corpo vegetativo differenziato in foglia, fusto e radice, tipico delle tracheofite; si contrappone al tallo.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.6"
+  },
+  {
+    "id": "bot-p1-filogenetico-034",
+    "topic": "botanica",
+    "question": "Da quale consapevolezza parte l'approccio filogenetico alla classificazione?",
+    "suggestion": "La somiglianza può ingannare.",
+    "options": [
+      "Che specie simili hanno sempre la stessa storia evolutiva",
+      "Che specie simili non hanno necessariamente la stessa storia evolutiva",
+      "Che i caratteri molecolari sono sempre meno affidabili di quelli morfologici"
+    ],
+    "correctIndex": 1,
+    "explanation": "L'approccio filogenetico considera la storia evolutiva e parte dalla consapevolezza che specie simili non hanno necessariamente la stessa storia; usa caratteri morfologici e molecolari.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.4"
+  }
+]

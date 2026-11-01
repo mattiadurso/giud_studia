@@ -1,0 +1,624 @@
+[
+  {
+    "id": "bot-p3-endosimbiosi-001",
+    "topic": "botanica",
+    "question": "Che cosa afferma la teoria endosimbiontica di Margulis?",
+    "suggestion": "Pensa all'origine di mitocondri e cloroplasti.",
+    "options": [
+      "Che mitocondri e cloroplasti erano procarioti indipendenti inglobati da una cellula ospite",
+      "Che il nucleo eucariote deriva dalla fusione di due cianobatteri con un archeobatterio diverso",
+      "Che gli eucarioti sono comparsi prima dei procarioti e li hanno poi originati per riduzione"
+    ],
+    "correctIndex": 0,
+    "explanation": "Secondo Margulis alcuni organelli, come mitocondri e cloroplasti, erano inizialmente cellule procariote indipendenti, inglobate da una cellula ospite in un processo di simbiosi.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.10"
+  },
+  {
+    "id": "bot-p3-prove-endosimbiosi-002",
+    "topic": "botanica",
+    "question": "Quali sono le prove della teoria endosimbiontica citate nella dispensa?",
+    "suggestion": "Guarda che cosa possiedono gli organelli.",
+    "options": [
+      "L'assenza di ribosomi e di membrane all'interno degli organelli",
+      "La presenza di peptidoglicano nella parete di tutte le cellule vegetali",
+      "La presenza di numerose membrane e di DNA proprio negli organelli"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le prove della teoria sono la presenza di numerose membrane e di DNA proprio negli organelli.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.11"
+  },
+  {
+    "id": "bot-p3-plastidi-secondari-003",
+    "topic": "botanica",
+    "question": "Quante membrane caratterizzano i plastidi derivati da endosimbiosi secondaria?",
+    "suggestion": "Quelli primari hanno doppia membrana.",
+    "options": [
+      "Una sola membrana",
+      "Tre o quattro membrane",
+      "Sempre e solo due membrane"
+    ],
+    "correctIndex": 1,
+    "explanation": "I plastidi primari hanno doppia membrana; quelli da endosimbiosi secondaria, in cui una cellula eucariotica è stata inglobata da un'altra, hanno tre o quattro membrane.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf pp.10-11"
+  },
+  {
+    "id": "bot-p3-plasmogamia-004",
+    "topic": "botanica",
+    "question": "Nella gamia, che cosa distingue la plasmogamia dalla cariogamia?",
+    "suggestion": "Una riguarda i citoplasmi, l'altra i nuclei.",
+    "options": [
+      "La plasmogamia è l'unione dei nuclei, la cariogamia il contatto tra i citoplasmi",
+      "La plasmogamia è il contatto tra i citoplasmi, la cariogamia l'unione dei nuclei",
+      "Sono due nomi per la formazione dei gameti all'interno dei gametangi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Plasmogamia: contatto tra i citoplasmi dei gameti; cariogamia: unione dei due nuclei. Normalmente avvengono in contemporanea.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.11"
+  },
+  {
+    "id": "bot-p3-oogamia-005",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza l'oogamia, tipica delle piante superiori?",
+    "suggestion": "Il gamete femminile resta fermo.",
+    "options": [
+      "Gamete maschile piccolo e mobile, femminile grande e immobile",
+      "Gameti di morfologia uguale, entrambi mobili nell'acqua",
+      "Gamete femminile piccolo e mobile, maschile grande e immobile"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nell'oogamia il gamete maschile è piccolo e mobile, quello femminile grande e immobile, e la cariogamia avviene all'interno della madre. Gameti uguali definiscono l'isogamia.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.11"
+  },
+  {
+    "id": "bot-p3-allogama-006",
+    "topic": "botanica",
+    "question": "Che cosa significa che la maggior parte delle piante è allogama?",
+    "suggestion": "'Allo-' = altro.",
+    "options": [
+      "Che si riproducono esclusivamente per via vegetativa, senza gameti",
+      "Che sviluppano l'ovulo senza alcuna fecondazione da parte del polline",
+      "Che hanno strutture per evitare l'autofecondazione"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le piante allogame possiedono strutture per evitare l'autofecondazione e favorire l'impollinazione incrociata; le autogame ammettono invece l'autofecondazione.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.11"
+  },
+  {
+    "id": "bot-p3-meiosi-mitosi-007",
+    "topic": "botanica",
+    "question": "Che cosa si ottiene dalla meiosi di una cellula 2n?",
+    "suggestion": "Il numero di serie cromosomiche si dimezza.",
+    "options": [
+      "Due cellule 2n geneticamente identiche alla madre",
+      "Cellule n, cioè aploidi",
+      "Cellule 4n, cioè poliploidi"
+    ],
+    "correctIndex": 1,
+    "explanation": "La meiosi da una cellula 2n produce cellule aploidi n (gametiche); la mitosi produce due cellule 2n identiche (cloni).",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.11"
+  },
+  {
+    "id": "bot-p3-sporofito-008",
+    "topic": "botanica",
+    "question": "Che cosa produce lo sporofito nel ciclo metagenetico?",
+    "suggestion": "Il nome lo dice.",
+    "options": [
+      "I gameti, per mitosi, che si uniscono poi nella fecondazione",
+      "Lo zigote, per fecondazione",
+      "Le spore, cellule che si sviluppano senza fecondazione"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lo sporofito, normalmente diploide, è la generazione che produce le spore, cellule riproduttive che si sviluppano senza fecondazione; il gametofito produce i gameti.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.11"
+  },
+  {
+    "id": "bot-p3-aplonte-009",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza un ciclo aplonte?",
+    "suggestion": "L'unica fase diploide dura pochissimo.",
+    "options": [
+      "La meiosi è zigotica: lo zigote si divide per meiosi formando cellule aploidi",
+      "La meiosi è gametica: un individuo diploide produce gameti aploidi per meiosi",
+      "La meiosi è sporica: lo sporofito diploide produce spore che originano un gametofito"
+    ],
+    "correctIndex": 0,
+    "explanation": "Aplonte: meiosi zigotica (alghe e funghi). Diplonte: meiosi gametica (animali, alcuni protisti, alghe brune). Aplodiplonte: meiosi sporica con alternanza di generazioni (piante).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.11"
+  },
+  {
+    "id": "bot-p3-aplodiplonte-010",
+    "topic": "botanica",
+    "question": "Quale tipo di ciclo metagenetico è tipico delle piante?",
+    "suggestion": "C'è un'alternanza di generazioni.",
+    "options": [
+      "Aplonte, con meiosi zigotica e lo zigote come unica fase diploide",
+      "Diplonte, con meiosi gametica",
+      "Aplodiplonte, con meiosi sporica"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le piante hanno un ciclo aplodiplonte: lo sporofito diploide produce spore per meiosi sporica, da cui si sviluppa un gametofito aploide che produce gameti.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.11"
+  },
+  {
+    "id": "bot-p3-gemmazione-011",
+    "topic": "botanica",
+    "question": "Nella riproduzione vegetativa, che cosa distingue la gemmazione dalla scissione?",
+    "suggestion": "Conta se l'organismo è uni- o pluricellulare.",
+    "options": [
+      "La gemmazione avviene in un organismo pluricellulare, la scissione negli unicellulari",
+      "La gemmazione produce individui geneticamente diversi dalla madre, la scissione invece cloni",
+      "La gemmazione richiede la meiosi, la scissione la fecondazione tra gameti"
+    ],
+    "correctIndex": 0,
+    "explanation": "Entrambe formano due cellule figlie per mitosi: la scissione è tipica degli unicellulari, la gemmazione avviene in un organismo pluricellulare. Tutte le modalità vegetative producono cloni.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.12"
+  },
+  {
+    "id": "bot-p3-protisti-artificiale-012",
+    "topic": "botanica",
+    "question": "Perché i protisti sono considerati un gruppo artificiale?",
+    "suggestion": "Pensa all'origine dei suoi membri.",
+    "options": [
+      "Perché sono stati creati in laboratorio per selezione artificiale",
+      "Perché i suoi membri derivano da progenitori diversi",
+      "Perché comprendono solo organismi autotrofi coltivati dall'uomo"
+    ],
+    "correctIndex": 1,
+    "explanation": "I protisti sono un gruppo artificiale ed eterogeneo, non naturale, perché i suoi membri derivano da progenitori diversi; comprendono autotrofi (alghe) ed eterotrofi (protozoi).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.12"
+  },
+  {
+    "id": "bot-p3-volvox-013",
+    "topic": "botanica",
+    "question": "Quale forma di microalga è rappresentata da Volvox?",
+    "suggestion": "È una colonia flagellata globosa.",
+    "options": [
+      "Capsale",
+      "Rizopodiale",
+      "Cenobio",
+      "Coccale"
+    ],
+    "correctIndex": 2,
+    "explanation": "Volvox è un cenobio, cioè una colonia flagellata globosa; Euglena è flagellata, la forma capsale è una colonia sessile di cellule senza parete e flagelli.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.12"
+  },
+  {
+    "id": "bot-p3-sifonale-014",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza la struttura sifonale di alcune macroalghe?",
+    "suggestion": "È unicellulare ma con molti nuclei.",
+    "options": [
+      "Cellule uninucleate stratificate con setti trasversali",
+      "Un tallo filamentoso di cellule con più nuclei nello stesso citoplasma",
+      "Pseudotessuti che imitano lamine, ramificazioni e strutture di ancoraggio"
+    ],
+    "correctIndex": 1,
+    "explanation": "La struttura sifonale è un tallo filamentoso con diversi nuclei che condividono lo stesso citoplasma. Le cellule uninucleate con setti sono la forma tricale; gli pseudotessuti la pseudoparenchimatica.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.12"
+  },
+  {
+    "id": "bot-p3-fitoplancton-015",
+    "topic": "botanica",
+    "question": "Perché il fitoplancton è fondamentale negli ambienti acquatici?",
+    "suggestion": "Pensa alla catena alimentare.",
+    "options": [
+      "Perché costituisce il primo anello della catena alimentare",
+      "Perché decompone la sostanza organica sul fondo del mare",
+      "Perché fissa i sedimenti rocciosi del fondale con i suoi rizoidi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il fitoplancton, alghe sospese nell'acqua, nelle zone superficiali è il primo anello della catena alimentare e permette la produzione di zooplancton.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.13"
+  },
+  {
+    "id": "bot-p3-fitobenthos-016",
+    "topic": "botanica",
+    "question": "Su che cosa si basa la disposizione verticale del fitobenthos sui fondali rocciosi?",
+    "suggestion": "La luce cambia con la profondità.",
+    "options": [
+      "Sulla salinità dell'acqua, che aumenta con la profondità",
+      "Sulla temperatura del fondale, che diminuisce progressivamente con la profondità",
+      "Sulla capacità dei pigmenti di catturare diverse lunghezze d'onda"
+    ],
+    "correctIndex": 2,
+    "explanation": "La disposizione del fitobenthos si basa sulla capacità dei pigmenti di catturare diverse lunghezze d'onda della luce.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.13"
+  },
+  {
+    "id": "bot-p3-gruppi-alghe-017",
+    "topic": "botanica",
+    "question": "In quali tre gruppi principali vengono suddivise le alghe?",
+    "suggestion": "Uno di essi comprende alghe rosse e verdi.",
+    "options": [
+      "Bacteria, Archaea ed Eukarya fotosintetici",
+      "Excavata, Cromoalveolata e Archaeplastida",
+      "Briofite, Pteridofite e Spermatofite"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le alghe si suddividono in Excavata (euglenoidi), Cromoalveolata (dinoflagellate, diatomee, alghe brune) e Archaeplastida (alghe rosse e verdi).",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.13"
+  },
+  {
+    "id": "bot-p3-euglena-018",
+    "topic": "botanica",
+    "question": "Che cosa avvolge le Euglenophyta, prive di parete cellulare?",
+    "suggestion": "È una pellicola proteica spiralata.",
+    "options": [
+      "Una teca di placche cellulosiche",
+      "Il periplasto",
+      "Due frustoli di silice"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le Euglenophyta sono senza parete e avvolte dal periplasto, una pellicola proteica spiralata. La teca di placche cellulosiche è delle dinoflagellate, i frustoli di silice delle diatomee.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.13"
+  },
+  {
+    "id": "bot-p3-fill-paramilon-019",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "La sostanza di riserva delle Euglenophyta, un polimero del glucosio contenuto in granuli citoplasmatici, si chiama ___.",
+    "answers": [["paramilon", "paramylon", "paramilo"]],
+    "suggestion": "Nella figura di Euglena compare come 'paramylon body'.",
+    "explanation": "Il paramilon è un polimero del glucosio con legami β-1,3, simile alla crisolaminarina, insolubile e contenuto in granuli citoplasmatici.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.13"
+  },
+  {
+    "id": "bot-p3-mixotrofi-020",
+    "topic": "botanica",
+    "question": "Che cosa significa che le Euglenophyta sono mixotrofe?",
+    "suggestion": "Combinano due modi di nutrirsi.",
+    "options": [
+      "Che vivono sia in acqua dolce sia in acqua marina senza distinzione",
+      "Che si riproducono sia per mitosi sia per meiosi a seconda della stagione",
+      "Che sono capaci sia di fotosintesi sia di nutrirsi di sostanza organica"
+    ],
+    "correctIndex": 2,
+    "explanation": "Mixotrofi: capaci sia di fotosintesi sia di nutrirsi di sostanza organica; le Euglenophyta hanno infatti un solco sulla superficie usato per nutrirsi.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.13"
+  },
+  {
+    "id": "bot-p3-dinoflagellate-021",
+    "topic": "botanica",
+    "question": "Da che cosa deriva il nome Alveolata delle dinoflagellate?",
+    "suggestion": "Sono piccole vescicole.",
+    "options": [
+      "Dagli alveoli posti sotto la membrana",
+      "Dai solchi in cui si trovano i flagelli",
+      "Dalle placche cellulosiche della teca"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le dinoflagellate presentano alveoli, piccole vescicole sotto la membrana, da cui il nome Alveolata; hanno anche solchi con flagelli per il movimento rotatorio.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.13"
+  },
+  {
+    "id": "bot-p3-zooxantelle-022",
+    "topic": "botanica",
+    "question": "Come si chiamano le dinoflagellate simbionti responsabili della colorazione delle barriere coralline?",
+    "suggestion": "Il nome contiene 'zoo-'.",
+    "options": [
+      "Ficobilisomi",
+      "Diatomee pennate",
+      "Zooxantelle",
+      "Carbossisomi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le dinoflagellate simbionti formano le zooxantelle, responsabili della colorazione delle barriere coralline.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.13"
+  },
+  {
+    "id": "bot-p3-stramenopili-023",
+    "topic": "botanica",
+    "question": "A che cosa si riferisce il nome Stramenopili, «capelli di paglia»?",
+    "suggestion": "Riguarda una struttura per il movimento.",
+    "options": [
+      "Ai sottili peli presenti sul flagello",
+      "Alle due metà silicee che formano la parete",
+      "Al colore giallo-bruno dato dalla fucoxantina"
+    ],
+    "correctIndex": 0,
+    "explanation": "Stramenopili significa «capelli di paglia», riferito ai sottili peli presenti sul flagello; la divisione comprende diatomee e alghe brune.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.14"
+  },
+  {
+    "id": "bot-p3-fill-frustoli-024",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "Nelle diatomee, le due metà silicee in cui è divisa la parete si chiamano ___.",
+    "answers": [["frustoli", "frustolo", "frustuli"]],
+    "suggestion": "Ogni cellula figlia ne riceve uno dalla madre.",
+    "explanation": "La parete delle diatomee è formata da due metà silicee dette frustoli, una che richiude l'altra.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.14"
+  },
+  {
+    "id": "bot-p3-diatomee-pennate-025",
+    "topic": "botanica",
+    "question": "Che cosa distingue le diatomee pennate da quelle centriche?",
+    "suggestion": "Guarda la simmetria della parete.",
+    "options": [
+      "Le pennate hanno simmetria radiale e mancano del rafe",
+      "Le pennate hanno parete di cellulosa, le centriche di silice",
+      "Le pennate hanno simmetria bilaterale e sono dotate di rafe"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le diatomee pennate hanno simmetria bilaterale e un rafe (fessura longitudinale); le centriche hanno simmetria radiale.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.14"
+  },
+  {
+    "id": "bot-p3-diatomee-mitosi-026",
+    "topic": "botanica",
+    "question": "Come si forma la parete delle cellule figlie quando una diatomea si divide per mitosi?",
+    "suggestion": "La parete è formata da due metà, una che richiude l'altra.",
+    "options": [
+      "Ogni figlia riceve metà frustolo dalla madre e costruisce l'altra metà al suo interno",
+      "Ogni figlia riceve un frustolo completo e la cellula madre si dissolve del tutto",
+      "Le figlie restano senza parete silicea fino alla successiva fase di riproduzione sessuale"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nella mitosi ogni cellula figlia (2n) riceve metà frustolo dalla madre e costituisce autonomamente l'altra metà al suo interno.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.14"
+  },
+  {
+    "id": "bot-p3-fucoxantina-027",
+    "topic": "botanica",
+    "question": "Quale pigmento accomuna diatomee e alghe brune e dà a queste ultime il colore bruno?",
+    "suggestion": "Il nome ricorda il genere Fucus.",
+    "options": [
+      "La ficocianina",
+      "La fucoxantina",
+      "La ficoeritrina",
+      "La clorofilla b"
+    ],
+    "correctIndex": 1,
+    "explanation": "La fucoxantina è presente nelle diatomee e nelle alghe brune, dove dà la colorazione bruna; la ficoeritrina è rossa, la ficocianina blu.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.14"
+  },
+  {
+    "id": "bot-p3-tallo-bruno-028",
+    "topic": "botanica",
+    "question": "Nel tallo delle alghe brune, che cos'è l'apterio?",
+    "suggestion": "È detto anche il 'piede'.",
+    "options": [
+      "La parte appiattita simile a una foglia",
+      "La parte allungata simile a un fusto",
+      "La struttura di ancoraggio al substrato"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nel tallo delle alghe brune si distinguono l'apterio (piede, ancoraggio), lo stipite (simile a un fusto) e la lamina (simile a una foglia).",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.14"
+  },
+  {
+    "id": "bot-p3-aerocisti-029",
+    "topic": "botanica",
+    "question": "A che cosa servono le aerocisti del genere Fucus?",
+    "suggestion": "Sono vescicole contenenti gas.",
+    "options": [
+      "A far assumere all'alga una posizione pseudoeretta",
+      "A trasportare il mannitolo di riserva lungo tutto lo stipite",
+      "A liberare le spore aploidi nell'acqua"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le aerocisti sono vescicole contenenti gas che fanno assumere all'alga una posizione pseudoeretta. Il mannitolo è trasportato dalle cellule allungate dello stipite.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.14"
+  },
+  {
+    "id": "bot-p3-mannitolo-030",
+    "topic": "botanica",
+    "question": "Quale sostanza di riserva viene trasportata dalle cellule allungate dello stipite delle alghe brune?",
+    "suggestion": "È uno zucchero di riserva.",
+    "options": [
+      "L'amido",
+      "Il paramilon",
+      "Il mannitolo",
+      "Il glicogeno"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lo stipite presenta cellule allungate, simili a quelle vascolari, in grado di trasportare nutrienti di riserva, in particolare il mannitolo.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.14"
+  },
+  {
+    "id": "bot-p3-alghe-rosse-flagelli-031",
+    "topic": "botanica",
+    "question": "Perché gli spermazi delle alghe rosse sono trasportati passivamente dall'acqua?",
+    "suggestion": "Le Rhodophyta mancano di una certa struttura.",
+    "options": [
+      "Perché le alghe rosse sono prive di flagelli",
+      "Perché gli spermazi sono troppo pesanti per nuotare",
+      "Perché vengono liberati solo durante le maree"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le alghe rosse sono prive di flagelli, quindi gli spermazi sono immobili e trasportati passivamente dall'acqua fino al tricogino del gametofito femminile.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.15"
+  },
+  {
+    "id": "bot-p3-alghe-coralline-032",
+    "topic": "botanica",
+    "question": "Perché molte alghe rosse sono dette alghe coralline?",
+    "suggestion": "Sono dure e pietrose.",
+    "options": [
+      "Perché vivono solo all'interno delle barriere coralline tropicali",
+      "Perché la parete contiene sostanze minerali che la irrigidiscono",
+      "Perché contengono zooxantelle simbionti che le colorano"
+    ],
+    "correctIndex": 1,
+    "explanation": "Molte alghe rosse sono dure e pietrose perché la parete può contenere sostanze minerali che la rendono più rigida: per questo sono dette coralline.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.15"
+  },
+  {
+    "id": "bot-p3-carposporofito-033",
+    "topic": "botanica",
+    "question": "Nel ciclo a tre generazioni delle alghe rosse, che cosa sviluppa lo zigote?",
+    "suggestion": "Lo zigote NON genera direttamente uno sporofito libero.",
+    "options": [
+      "Un tetrasporofito che produce spore per meiosi",
+      "Un gametofito maschile con spermazi",
+      "Un carposporofito che libera spore diploidi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Lo zigote sviluppa un carposporofito (2n), che libera spore diploidi; queste originano il tetrasporofito (2n), che per meiosi produce le spore da cui nascono i gametofiti.",
+    "difficulty": "hard",
+    "source": "Dispense_Botanica_Snella.pdf p.15"
+  },
+  {
+    "id": "bot-p3-isomorfo-034",
+    "topic": "botanica",
+    "question": "Perché il ciclo delle alghe rosse è detto isomorfo?",
+    "suggestion": "Confronta due generazioni del ciclo.",
+    "options": [
+      "Perché gametofito e tetrasporofito sono identici morfologicamente",
+      "Perché tutte e tre le generazioni del ciclo sono diploidi",
+      "Perché i gameti maschili e femminili hanno la stessa forma e dimensione"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il ciclo è isomorfo perché il gametofito e il tetrasporofito sono identici morfologicamente.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.15"
+  },
+  {
+    "id": "bot-p3-sporopollenina-035",
+    "topic": "botanica",
+    "question": "Perché si pensa che le alghe verdi siano i progenitori delle prime piante terrestri?",
+    "suggestion": "Pensa a una sostanza molto resistente condivisa con le briofite.",
+    "options": [
+      "Perché le alghe verdi terrestri possiedono sporopollenina, come le briofite",
+      "Perché le alghe verdi sono prive di parete cellulare come le briofite",
+      "Perché le alghe verdi hanno cloroplasti a quattro membrane, come quelli delle piante"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le alghe verdi terrestri possiedono sporopollenina, caratteristica che le accomuna alle briofite; hanno inoltre lo stesso corredo di pigmenti delle piante vascolari (clorofilla a e b, carotenoidi) e cloroplasti a due membrane.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.15"
+  },
+  {
+    "id": "bot-p3-pigmenti-verdi-036",
+    "topic": "botanica",
+    "question": "Quale corredo di pigmenti hanno le alghe verdi, uguale a quello delle piante vascolari?",
+    "suggestion": "Manca qualsiasi pigmento bruno o rosso.",
+    "options": [
+      "Clorofilla a e c e fucoxantina",
+      "Clorofilla a, ficocianina e ficoeritrina",
+      "Clorofilla a e b e carotenoidi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le alghe verdi hanno clorofilla a e b e carotenoidi, come le piante vascolari; clorofilla c e fucoxantina sono di diatomee e alghe brune, le ficobiline di cianobatteri e alghe rosse.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.15"
+  },
+  {
+    "id": "bot-p3-fragmoplasto-037",
+    "topic": "botanica",
+    "question": "Perché le Charophyceae sono considerate le più vicine all'antenato delle briofite?",
+    "suggestion": "Guarda come si forma il setto durante la divisione cellulare.",
+    "options": [
+      "Perché si dividono con un ficoplasto disposto parallelamente al piano di divisione",
+      "Perché si dividono con un fragmoplasto, come le prime piante terrestri",
+      "Perché sono prive di parete cellulare e di cloroplasti propri"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nelle Charophyceae il setto si origina centralmente, perpendicolare al piano di divisione: è il fragmoplasto, analogo a quello delle briofite. Le Chlorophyceae usano invece il ficoplasto.",
+    "difficulty": "hard",
+    "source": "Dispense_Botanica_Snella.pdf p.15"
+  },
+  {
+    "id": "bot-p3-fill-ficoplasto-038",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "Il sistema di microtubuli parallelo al piano di divisione, tipico delle Chlorophyceae, si chiama ___.",
+    "answers": [["ficoplasto"]],
+    "suggestion": "Si contrappone al fragmoplasto.",
+    "explanation": "Il ficoplasto assicura il corretto posizionamento del solco di divisione nelle Chlorophyceae.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.15"
+  },
+  {
+    "id": "bot-p3-chlamydomonas-039",
+    "topic": "botanica",
+    "question": "Che cosa sono le zigospore di Chlamydomonas?",
+    "suggestion": "Sono zigoti particolari.",
+    "options": [
+      "Zigoti 2n con parete spessa e resistente",
+      "Spore aploidi prodotte per mitosi dalla colonia",
+      "Gameti flagellati riuniti in gruppi nel citoplasma"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le zigospore sono zigoti (2n) con parete spessa e resistente, prodotti nella riproduzione sessuale di Chlamydomonas.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.16"
+  },
+  {
+    "id": "bot-p3-spirogyra-040",
+    "topic": "botanica",
+    "question": "Come avviene la fecondazione nell'alga filamentosa Spirogyra?",
+    "suggestion": "Le cellule si 'collegano' tra loro.",
+    "options": [
+      "Tramite spermatozoidi biflagellati che nuotano verso l'archegonio",
+      "Tramite estensioni cellulari che fungono da tubi di coniugazione",
+      "Tramite spermazi immobili trasportati dall'acqua al tricogino"
+    ],
+    "correctIndex": 1,
+    "explanation": "In Spirogyra la fecondazione avviene attraverso estensioni della cellula che fungono da tubi di coniugazione tra gametofiti + e −; la cellula risultante forma una zigospora a parete spessa.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.16"
+  },
+  {
+    "id": "bot-p3-characeae-041",
+    "topic": "botanica",
+    "question": "Come è fatto il tallo delle Characeae, il gruppo più vicino alle briofite?",
+    "suggestion": "La forma ricorda un oggetto che porta candele.",
+    "options": [
+      "A candelabro, con nodi, internodi e rami verticillati",
+      "Laminare e appiattito, ancorato da rizoidi unicellulari",
+      "Filamentoso e cenocitico, senza setti né ramificazioni"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le Characeae hanno un tallo a candelabro, con nodi e internodi da cui partono rami verticillati, simile ad alcune angiosperme acquatiche.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.16"
+  },
+  {
+    "id": "bot-p3-diatomee-ambiente-042",
+    "topic": "botanica",
+    "question": "In quali ambienti vivono le diatomee?",
+    "suggestion": "Acque povere di nutrienti.",
+    "options": [
+      "In mari tropicali caldi e ricchi di nutrienti",
+      "Solo in sorgenti termali ad alta temperatura",
+      "In mari freddi e acque dolci oligotrofe"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le diatomee vivono in mari freddi e acque dolci oligotrofe, cioè con pochi nutrienti.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.14"
+  }
+]

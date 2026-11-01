@@ -1,0 +1,449 @@
+[
+  {
+    "id": "bot-p2-nucleoide-001",
+    "topic": "botanica",
+    "question": "Dove si trova il DNA in una cellula procariote?",
+    "suggestion": "Non è racchiuso da una membrana.",
+    "options": [
+      "Nel nucleoide, una regione del citoplasma senza membrana",
+      "In un nucleo delimitato da doppia membrana",
+      "Esclusivamente nei plasmidi dispersi in modo casuale nel citosol"
+    ],
+    "correctIndex": 0,
+    "explanation": "Nei procarioti il DNA è circolare e condensato nel nucleoide, una regione del citoplasma non delimitata da membrana; possono esserci anche plasmidi.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.6"
+  },
+  {
+    "id": "bot-p2-fill-plasmidi-002",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "I piccoli frammenti di DNA circolare separati dal cromosoma principale dei procarioti si chiamano ___.",
+    "answers": [["plasmidi", "plasmide"]],
+    "suggestion": "Vengono scambiati durante la coniugazione.",
+    "explanation": "I plasmidi sono piccole molecole di DNA circolare separate dal cromosoma principale.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.6"
+  },
+  {
+    "id": "bot-p2-membrana-steroli-003",
+    "topic": "botanica",
+    "question": "Che cosa manca nella membrana dei procarioti rispetto a quella degli eucarioti?",
+    "suggestion": "Sono lipidi che negli eucarioti la stabilizzano.",
+    "options": [
+      "I fosfolipidi",
+      "Le proteine di membrana",
+      "Gli steroli"
+    ],
+    "correctIndex": 2,
+    "explanation": "I procarioti hanno una membrana priva di steroli, i lipidi che negli eucarioti la stabilizzano, e una parete cellulare.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.6"
+  },
+  {
+    "id": "bot-p2-peptidoglicano-004",
+    "topic": "botanica",
+    "question": "Perché il peptidoglicano è considerato la molecola caratteristica del dominio Bacteria?",
+    "suggestion": "Confronta con l'altro dominio procariote.",
+    "options": [
+      "Perché è presente anche negli eucarioti ma in quantità minori",
+      "Perché forma la parete dei batteri e non è presente negli Archaea",
+      "Perché è il lipide a legame etere tipico delle membrane batteriche"
+    ],
+    "correctIndex": 1,
+    "explanation": "La parete dei batteri è formata da peptidoglicano, che non è presente negli Archaea: per questo è la molecola caratteristica del dominio. I lipidi a legame etere sono tipici degli Archaea.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.7"
+  },
+  {
+    "id": "bot-p2-gram-005",
+    "topic": "botanica",
+    "question": "Che cosa distingue i batteri Gram negativi dai Gram positivi?",
+    "suggestion": "Pensa a dove si trova il peptidoglicano.",
+    "options": [
+      "Trattengono il cristal violetto e hanno un unico strato uniforme di peptidoglicano",
+      "Non trattengono il colorante e il peptidoglicano si trova tra due membrane",
+      "Sono privi di peptidoglicano e hanno lipidi con legame etere nella membrana"
+    ],
+    "correctIndex": 1,
+    "explanation": "I Gram negativi (es. Pseudomonas) non trattengono il cristal violetto e hanno il peptidoglicano tra due membrane; i Gram positivi (es. Staphylococcus) lo trattengono e hanno un unico strato uniforme.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.7"
+  },
+  {
+    "id": "bot-p2-staphylococcus-006",
+    "topic": "botanica",
+    "question": "Quale batterio è citato come esempio di Gram positivo?",
+    "suggestion": "Il nome indica la forma a cocco.",
+    "options": [
+      "Pseudomonas",
+      "Nostoc, un cianobatterio",
+      "Staphylococcus",
+      "Oscillatoria"
+    ],
+    "correctIndex": 2,
+    "explanation": "Staphylococcus è l'esempio di Gram positivo; Pseudomonas di Gram negativo. Nostoc e Oscillatoria sono cianobatteri.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.7"
+  },
+  {
+    "id": "bot-p2-forme-007",
+    "topic": "botanica",
+    "question": "Come si chiamano i batteri a forma di bastoncello?",
+    "suggestion": "Cocchi sono rotondi, spirilli a spirale.",
+    "options": [
+      "Cocchi",
+      "Vibrioni",
+      "Spirilli",
+      "Bacilli"
+    ],
+    "correctIndex": 3,
+    "explanation": "Cocchi: forma rotonda; bacilli: bastoncello; spirilli o vibrioni: spirale.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.7"
+  },
+  {
+    "id": "bot-p2-biofilm-008",
+    "topic": "botanica",
+    "question": "Quale funzione ha il biofilm secreto dai batteri su una superficie?",
+    "suggestion": "È una sostanza mucillaginosa di zuccheri.",
+    "options": [
+      "Protegge la colonia da altri patogeni e aumenta la comunicazione tra le cellule",
+      "Permette ai batteri di fissare l'azoto atmosferico anche in completa assenza di ossigeno",
+      "Sostituisce la parete cellulare nei batteri che sono privi di peptidoglicano"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il biofilm, sostanza mucillaginosa di zuccheri, tiene la colonia protetta e separata da altri patogeni e aumenta la comunicazione tra le cellule; alla sua maturazione avviene la colonizzazione della superficie.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.7"
+  },
+  {
+    "id": "bot-p2-flagelli-009",
+    "topic": "botanica",
+    "question": "Quale caratteristica hanno i flagelli batterici?",
+    "suggestion": "Sono diversi da quelli eucariotici.",
+    "options": [
+      "Sono formati da flagellina e si accrescono apicalmente",
+      "Sono formati da tubulina e si accrescono dalla base",
+      "Sono identici ai flagelli eucariotici e mobili per contrazione"
+    ],
+    "correctIndex": 0,
+    "explanation": "I flagelli batterici sono formati da flagellina, sono diversi da quelli eucariotici e si accrescono apicalmente, cioè dall'estremità.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.7"
+  },
+  {
+    "id": "bot-p2-pili-010",
+    "topic": "botanica",
+    "question": "Che ruolo hanno fimbrie e pili nei batteri?",
+    "suggestion": "Pensa alla coniugazione.",
+    "options": [
+      "Permettono il movimento rotatorio della cellula",
+      "Producono le endospore in condizioni sfavorevoli",
+      "Servono allo scambio di materiale genetico"
+    ],
+    "correctIndex": 2,
+    "explanation": "Fimbrie e pili hanno un ruolo di scambio di materiale genetico durante la coniugazione, il passaggio di DNA plasmidico tramite il pilo sessuale.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.7"
+  },
+  {
+    "id": "bot-p2-anaerobi-011",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza un anaerobio obbligato, come il botulino?",
+    "suggestion": "L'ossigeno per lui è un problema.",
+    "options": [
+      "Vive sia in presenza sia in assenza di ossigeno",
+      "Ha bisogno di ossigeno per svolgere la respirazione",
+      "Non è in grado di vivere in presenza di ossigeno"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gli anaerobi obbligati (es. botulino) non possono vivere in presenza di ossigeno; gli anaerobi facoltativi vivono sia con sia senza ossigeno.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf pp.7-8"
+  },
+  {
+    "id": "bot-p2-chemioautotrofi-012",
+    "topic": "botanica",
+    "question": "Come ottengono energia i batteri chemioautotrofi?",
+    "suggestion": "Il prefisso 'chemio-' indica la fonte di energia.",
+    "options": [
+      "Dalla luce, usando CO₂ come fonte di carbonio",
+      "Dalla demolizione della sostanza organica morta presente nel suolo",
+      "Dall'ossidazione di composti inorganici con reazioni redox"
+    ],
+    "correctIndex": 2,
+    "explanation": "I chemioautotrofi (es. sorgenti termali) usano composti inorganici ossidabili per creare carboidrati tramite reazioni redox; i fotoautotrofi usano luce e CO₂; i saprofiti sostanza organica morta.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.8"
+  },
+  {
+    "id": "bot-p2-fotoeterotrofi-013",
+    "topic": "botanica",
+    "question": "Quali risorse sfruttano i batteri fotoeterotrofi?",
+    "suggestion": "Combina il significato di 'foto-' ed 'etero-'.",
+    "options": [
+      "Luce e sostanza organica",
+      "Luce e anidride carbonica",
+      "Composti inorganici e CO₂"
+    ],
+    "correctIndex": 0,
+    "explanation": "I fotoeterotrofi sfruttano la luce come fonte di energia e la sostanza organica come fonte di carbonio.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.8"
+  },
+  {
+    "id": "bot-p2-scissione-014",
+    "topic": "botanica",
+    "question": "Che cosa produce la scissione binaria nei batteri?",
+    "suggestion": "La riproduzione batterica è asessuata.",
+    "options": [
+      "Cellule figlie geneticamente diverse grazie al crossing-over",
+      "Cloni geneticamente identici alla cellula madre",
+      "Endospore resistenti a condizioni sfavorevoli"
+    ],
+    "correctIndex": 1,
+    "explanation": "Nella scissione binaria il DNA si replica a partire dall'origine di replicazione e segue una divisione: si formano cloni identici alla cellula madre.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.8"
+  },
+  {
+    "id": "bot-p2-endospore-015",
+    "topic": "botanica",
+    "question": "In quali condizioni alcuni batteri formano endospore?",
+    "suggestion": "Sono cellule quiescenti di resistenza.",
+    "options": [
+      "In condizioni sfavorevoli, ad esempio di scarsità di risorse",
+      "Quando le risorse sono abbondanti e la popolazione cresce rapidamente",
+      "Solo durante la coniugazione, per scambiare plasmidi"
+    ],
+    "correctIndex": 0,
+    "explanation": "In condizioni sfavorevoli, ad esempio di scarsità di risorse, alcune specie producono endospore durevoli che restano vitali anche per anni e germinano quando le condizioni migliorano.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.8"
+  },
+  {
+    "id": "bot-p2-frammentazione-016",
+    "topic": "botanica",
+    "question": "Quale modalità di riproduzione è tipica delle specie batteriche coloniali?",
+    "suggestion": "Alcuni individui si staccano da una catena.",
+    "options": [
+      "La frammentazione",
+      "La sporulazione",
+      "La gemmazione",
+      "La coniugazione tramite pili"
+    ],
+    "correctIndex": 0,
+    "explanation": "La frammentazione, tipica delle specie coloniali, consiste nel distacco di alcuni individui da una catena batterica.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.8"
+  },
+  {
+    "id": "bot-p2-ruolo-ecologico-017",
+    "topic": "botanica",
+    "question": "Perché i batteri hanno un ruolo fondamentale nei cicli del carbonio e dell'azoto?",
+    "suggestion": "Pensa a decomposizione e fissazione.",
+    "options": [
+      "Perché sono gli unici organismi capaci di fotosintesi ossigenica",
+      "Perché decompongono la materia organica e fissano l'azoto atmosferico",
+      "Perché trattengono carbonio e azoto senza mai rilasciarli nell'ambiente"
+    ],
+    "correctIndex": 1,
+    "explanation": "I batteri decompongono la materia organica, rendendo disponibili i composti, e contribuiscono alla fissazione dell'azoto atmosferico.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.8"
+  },
+  {
+    "id": "bot-p2-cianobatteri-carta-018",
+    "topic": "botanica",
+    "question": "Quale combinazione descrive correttamente i cianobatteri?",
+    "suggestion": "Sono i primi organismi fotoautotrofi ossigenici.",
+    "options": [
+      "Anaerobi, chemioautotrofi e Gram positivi",
+      "Aerobi, fotoeterotrofi e Gram positivi",
+      "Aerobi, fotoautotrofi e Gram negativi"
+    ],
+    "correctIndex": 2,
+    "explanation": "I cianobatteri sono procarioti unicellulari o coloniali, aerobi, fotoautotrofi e Gram negativi.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.9"
+  },
+  {
+    "id": "bot-p2-nostoc-019",
+    "topic": "botanica",
+    "question": "Quale genere di cianobatteri è citato come fissatore di azoto?",
+    "suggestion": "Forma colonie filamentose.",
+    "options": [
+      "Gloeocapsa",
+      "Merismopedia",
+      "Spirulina",
+      "Nostoc"
+    ],
+    "correctIndex": 3,
+    "explanation": "Nostoc è citato come fissatore di azoto; Gloeocapsa è epilitica, Merismopedia endolitica, Spirulina e Oscillatoria hanno movimento oscillatorio.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.9"
+  },
+  {
+    "id": "bot-p2-cromatoplasma-020",
+    "topic": "botanica",
+    "question": "Che cosa si trova nel cromatoplasma di un cianobatterio?",
+    "suggestion": "È la zona esterna della cellula.",
+    "options": [
+      "Il nucleoide, i vacuoli gassosi e i carbossisomi",
+      "Le membrane tilacoidali con i ficobilisomi",
+      "I granuli di cianoficina e di glicogeno"
+    ],
+    "correctIndex": 1,
+    "explanation": "Il cromatoplasma (zona esterna) è formato da membrane tilacoidali con ficobilisomi; il centroplasma (zona centrale) contiene nucleoide, vacuoli gassosi, carbossisomi e granuli di riserva.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.9"
+  },
+  {
+    "id": "bot-p2-carbossisomi-021",
+    "topic": "botanica",
+    "question": "Che cosa contengono i carbossisomi dei cianobatteri?",
+    "suggestion": "È l'enzima che fissa la CO₂.",
+    "options": [
+      "La RubisCO",
+      "La ficoeritrina",
+      "La cianoficina"
+    ],
+    "correctIndex": 0,
+    "explanation": "I carbossisomi del centroplasma contengono la RubisCO, l'enzima che fissa la CO₂ durante la fotosintesi.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.9"
+  },
+  {
+    "id": "bot-p2-cianoficina-022",
+    "topic": "botanica",
+    "question": "Di quale elemento è riserva la cianoficina nei cianobatteri?",
+    "suggestion": "I polifosfati sono riserva per l'ATP, il glicogeno per gli zuccheri.",
+    "options": [
+      "Di fosforo",
+      "Di carbonio",
+      "Di azoto",
+      "Di zolfo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Granuli di riserva: polifosfati per la produzione di ATP, cianoficina per l'azoto, glicogeno per gli zuccheri.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.9"
+  },
+  {
+    "id": "bot-p2-vacuoli-gassosi-023",
+    "topic": "botanica",
+    "question": "A che cosa servono i vacuoli gassosi dei cianobatteri?",
+    "suggestion": "Sono vescicole piene di gas.",
+    "options": [
+      "A regolare il galleggiamento",
+      "A immagazzinare l'ossigeno prodotto dalla fotosintesi",
+      "A fissare l'azoto atmosferico in assenza di ossigeno"
+    ],
+    "correctIndex": 0,
+    "explanation": "I vacuoli gassosi sono vescicole piene di gas che permettono di regolare il galleggiamento.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.9"
+  },
+  {
+    "id": "bot-p2-ficobiline-024",
+    "topic": "botanica",
+    "question": "Quali sono le ficobiline dei cianobatteri?",
+    "suggestion": "Una è blu, l'altra rossa.",
+    "options": [
+      "Clorofilla a e clorofilla b",
+      "Ficocianina e ficoeritrina",
+      "Fucoxantina e carotenoidi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le ficobiline, pigmenti accessori contenuti nei ficobilisomi, sono la ficocianina (blu) e la ficoeritrina (rossa).",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.9"
+  },
+  {
+    "id": "bot-p2-eterocisti-025",
+    "topic": "botanica",
+    "question": "Perché le eterocisti dei cianobatteri non producono ossigeno?",
+    "suggestion": "Manca uno dei due fotosistemi.",
+    "options": [
+      "Perché sono prive di fotosistema II",
+      "Perché sono prive di clorofilla a e di carotenoidi",
+      "Perché sono cellule morte con funzione di sostegno"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le eterocisti, più grandi e con parete inspessita e incolore, sono prive di fotosistema II e quindi non producono ossigeno: in questo modo possono fissare l'azoto atmosferico per l'intera colonia.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.10"
+  },
+  {
+    "id": "bot-p2-fill-eterocisti-026",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "Le cellule specializzate dei cianobatteri, a parete inspessita, che fissano l'azoto per la colonia si chiamano ___.",
+    "answers": [["eterocisti", "eterociste"]],
+    "suggestion": "'Etero-' = diverso.",
+    "explanation": "Le eterocisti fissano l'azoto atmosferico e lo forniscono all'intera colonia, permettendole di vivere in ambienti sfavorevoli.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.10"
+  },
+  {
+    "id": "bot-p2-catastrofe-ossigeno-027",
+    "topic": "botanica",
+    "question": "Che cos'è la 'catastrofe dell'ossigeno' resa possibile dai cianobatteri?",
+    "suggestion": "Riguarda la composizione dell'atmosfera.",
+    "options": [
+      "L'estinzione dei cianobatteri causata dall'ossigeno che producevano",
+      "La trasformazione dell'atmosfera da riducente a ossidante",
+      "La scomparsa dell'ossigeno dagli oceani primitivi"
+    ],
+    "correctIndex": 1,
+    "explanation": "I cianobatteri, primi organismi a eliminare ossigeno come scarto, hanno causato l'accumulo di ossigeno nell'atmosfera, trasformandola da riducente a ossidante.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.10"
+  },
+  {
+    "id": "bot-p2-archaea-lipidi-028",
+    "topic": "botanica",
+    "question": "Che tipo di legame hanno i lipidi di membrana degli Archaea?",
+    "suggestion": "È diverso da quello di batteri ed eucarioti.",
+    "options": [
+      "Legame estere (R-COO-R)",
+      "Legame peptidico",
+      "Legame etere (R-O-R)"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gli Archaea hanno lipidi con legame etere (R-O-R) e non estere (R-COO-R), tipico di batteri ed eucarioti; inoltre mancano di peptidoglicano.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.10"
+  },
+  {
+    "id": "bot-p2-metanogeni-029",
+    "topic": "botanica",
+    "question": "Che cosa caratterizza gli Archaea metanogeni?",
+    "suggestion": "Producono un gas.",
+    "options": [
+      "Producono metano dall'idrogeno e sono strettamente anaerobi",
+      "Vivono in luoghi altamente salati e sono chemioeterotrofi",
+      "Vivono ad alte temperature e metabolizzano lo zolfo in vari modi"
+    ],
+    "correctIndex": 0,
+    "explanation": "I metanogeni producono metano a partire dall'idrogeno e sono strettamente anaerobi. Gli alofili estremi vivono in ambienti salati, i termofili estremi ad alte temperature metabolizzando lo zolfo.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.10"
+  },
+  {
+    "id": "bot-p2-alofili-030",
+    "topic": "botanica",
+    "question": "Quale esempio di ambiente è citato per gli Archaea alofili estremi?",
+    "suggestion": "Il nome significa 'amanti del sale'.",
+    "options": [
+      "Le sorgenti termali",
+      "Il Mar Morto",
+      "I ghiacciai polari"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gli alofili estremi vivono in luoghi altamente salati come il Mar Morto e sono chemioeterotrofi; le sorgenti termali sono l'ambiente dei termofili.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.10"
+  }
+]

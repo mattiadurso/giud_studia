@@ -1,0 +1,671 @@
+[
+  {
+    "id": "bot-p4-embriofite-001",
+    "topic": "botanica",
+    "question": "Quale carattere accomuna tutte le embriofite?",
+    "suggestion": "Il nome stesso del gruppo lo suggerisce.",
+    "options": [
+      "La presenza dell'embrione, il giovane sporofito che si sviluppa dallo zigote",
+      "La presenza di tessuti vascolari lignificati in tutte le parti della pianta adulta",
+      "La produzione di semi racchiusi all'interno di un frutto protettivo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tutte le embriofite (piante terrestri) sono caratterizzate dalla presenza dell'embrione, il giovane sporofito che si sviluppa dallo zigote.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.17"
+  },
+  {
+    "id": "bot-p4-conquista-terre-002",
+    "topic": "botanica",
+    "question": "Quale adattamento cellulare ha permesso il sostegno nelle piante terrestri?",
+    "suggestion": "È un polimero che irrigidisce la parete.",
+    "options": [
+      "Il passaggio a una parete rigida in lignina",
+      "La perdita completa della parete cellulare",
+      "Il passaggio a una parete silicea in due metà"
+    ],
+    "correctIndex": 0,
+    "explanation": "Tra gli adattamenti cellulari alla vita terrestre c'è il passaggio da una parete elastica a una parete rigida in lignina, con funzione di sostegno.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.17"
+  },
+  {
+    "id": "bot-p4-aplodiplonte-terrestri-003",
+    "topic": "botanica",
+    "question": "Perché le piante terrestri hanno adottato una riproduzione esclusivamente aplodiplonte?",
+    "suggestion": "Una delle due fasi viene 'minimizzata'.",
+    "options": [
+      "Per eliminare del tutto la fase diploide e la meiosi sporica",
+      "Per ridurre al massimo la fase aploide",
+      "Per rendere la fecondazione indipendente dalla presenza di gametangi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Tra gli adattamenti riproduttivi c'è la riproduzione esclusivamente aplodiplonte, con alternanza di generazioni, per ridurre al massimo la fase aploide.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.17"
+  },
+  {
+    "id": "bot-p4-gametangi-004",
+    "topic": "botanica",
+    "question": "Come si chiamano i gametangi femminili delle briofite e delle piante vascolari?",
+    "suggestion": "Quelli maschili sono gli anteridi.",
+    "options": [
+      "Sporangi",
+      "Ascogoni",
+      "Tricogini",
+      "Archegoni"
+    ],
+    "correctIndex": 3,
+    "explanation": "Briofite e piante vascolari hanno gametangi maschili (anteridi) e femminili (archegoni), e lo zigote resta nell'archegonio.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.18"
+  },
+  {
+    "id": "bot-p4-gametofito-dominante-005",
+    "topic": "botanica",
+    "question": "Nelle briofite, quale generazione è dominante?",
+    "suggestion": "Nelle piante vascolari è il contrario.",
+    "options": [
+      "Lo sporofito, mentre il gametofito è piccolo e dipendente",
+      "Nessuna delle due: sono di uguali dimensioni e indipendenti",
+      "Il gametofito, mentre lo sporofito è piccolo e dipendente"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nelle briofite il gametofito è dominante e lo sporofito è piccolo, dipendente dal gametofito, non ramificato e con un solo sporangio; nelle piante vascolari è il contrario.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.18"
+  },
+  {
+    "id": "bot-p4-briofite-vasi-006",
+    "topic": "botanica",
+    "question": "Che cosa distingue i tessuti di trasporto di alcune briofite da quelli delle piante vascolari?",
+    "suggestion": "Pensa alla lignina.",
+    "options": [
+      "Non sono lignificati",
+      "Sono formati da trachee e tracheidi",
+      "Sono disposti in un'eustele a fasci distinti"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le briofite non hanno veri tessuti vascolari: alcune possiedono tessuti specializzati nel trasporto, ma non sono lignificati.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.18"
+  },
+  {
+    "id": "bot-p4-stomi-briofite-007",
+    "topic": "botanica",
+    "question": "Perché gli stomi delle briofite sono pori fissi sempre aperti?",
+    "suggestion": "Manca qualcosa che regola l'apertura.",
+    "options": [
+      "Perché sono coperti da uno strato di cuticola cerosa che ne impedisce la chiusura",
+      "Perché sono collegati direttamente ai tessuti vascolari lignificati del fusto",
+      "Perché non possiedono le cellule di guardia"
+    ],
+    "correctIndex": 2,
+    "explanation": "Negli stomi delle briofite mancano le cellule di guardia che regolano l'apertura: per questo sono pori fissi, sempre aperti.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.18"
+  },
+  {
+    "id": "bot-p4-acqua-riproduzione-008",
+    "topic": "botanica",
+    "question": "Perché nelle briofite l'acqua resta indispensabile per la riproduzione?",
+    "suggestion": "Pensa a come i gameti maschili raggiungono la cellula uovo.",
+    "options": [
+      "Perché gli spermatozoidi devono raggiungere l'archegonio",
+      "Perché le spore germinano soltanto se completamente sommerse in acqua dolce",
+      "Perché lo sporofito assorbe l'acqua dal suolo tramite radici vere"
+    ],
+    "correctIndex": 0,
+    "explanation": "Pur con gameti e spore tolleranti alla siccità, nelle briofite l'acqua è indispensabile per far giungere gli spermatozoidi biflagellati nell'archegonio.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.18"
+  },
+  {
+    "id": "bot-p4-scodella-009",
+    "topic": "botanica",
+    "question": "Dove sono contenute le gemme per la riproduzione asessuata delle briofite?",
+    "suggestion": "Il nome ricorda un contenitore da tavola.",
+    "options": [
+      "Negli archegoni a forma di fiasco",
+      "Nella capsula dello sporofito",
+      "Nella scodella propagolifera"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le gemme, piccoli gruppi di cellule capaci di originare un nuovo individuo, sono contenute nella scodella propagolifera e disperse dall'acqua.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.18"
+  },
+  {
+    "id": "bot-p4-monoiche-010",
+    "topic": "botanica",
+    "question": "Quando una briofita si dice dioica?",
+    "suggestion": "'Di-oica' = due case.",
+    "options": [
+      "Quando organi maschili e femminili si trovano su individui diversi",
+      "Quando organi maschili e femminili si trovano sullo stesso individuo",
+      "Quando produce due tipi di spore di dimensioni molto diverse tra loro"
+    ],
+    "correctIndex": 0,
+    "explanation": "Dioica: organi maschili e femminili su individui diversi; monoica: sullo stesso individuo. Due tipi di spore indicano eterosporia.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf pp.18-19"
+  },
+  {
+    "id": "bot-p4-sporofito-parti-011",
+    "topic": "botanica",
+    "question": "Da quali parti è composto lo sporofito maturo di una briofita?",
+    "suggestion": "Una parte lo collega al gametofito.",
+    "options": [
+      "Piede, seta e capsula",
+      "Rizoide, cauloide e filloide",
+      "Apterio, stipite e lamina"
+    ],
+    "correctIndex": 0,
+    "explanation": "Lo sporofito maturo è composto da piede (collegamento al gametofito), seta (sostegno) e capsula (sporangio con le spore). Rizoidi, cauloidi e filloidi appartengono al gametofito dei muschi; apterio, stipite e lamina alle alghe brune.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.19"
+  },
+  {
+    "id": "bot-p4-briofite-phyla-012",
+    "topic": "botanica",
+    "question": "Quali sono i tre phyla in cui si dividono le briofite?",
+    "suggestion": "Comprendono le 'erbe cornute'.",
+    "options": [
+      "Licofite, Monilofite ed Equiseti, tutte prive di semi",
+      "Zygomycota, Ascomycota e Basidiomycota",
+      "Epatiche, Antocerote e Briofite in senso stretto"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le briofite, gruppo parafiletico, comprendono 3 phyla: Epatiche (Marchantiophyta), Antocerote (Anthocerotophyta) e Briofite in senso stretto (Bryophyta, i muschi).",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.19"
+  },
+  {
+    "id": "bot-p4-epatiche-nome-013",
+    "topic": "botanica",
+    "question": "Da che cosa deriva il nome delle epatiche?",
+    "suggestion": "'Epatos' significa fegato.",
+    "options": [
+      "Dalla forma del tallo",
+      "Dal loro uso medicinale contro le malattie del fegato",
+      "Dal colore rosso scuro del gametofito maturo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il nome deriva da «epatos» = fegato, per la forma del tallo.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.19"
+  },
+  {
+    "id": "bot-p4-marchantia-pagine-014",
+    "topic": "botanica",
+    "question": "Che cosa si trova sotto i pori della pagina superiore del tallo delle epatiche?",
+    "suggestion": "Somigliano al tessuto lacunoso del mesofillo.",
+    "options": [
+      "Rizoidi filamentosi unicellulari di ancoraggio",
+      "Gemme per la riproduzione asessuata",
+      "Vuoti d'aria detti camere"
+    ],
+    "correctIndex": 2,
+    "explanation": "La pagina superiore ha cuticola, cloroplasti e pori ad apertura fissa sotto cui si trovano camere d'aria; la pagina inferiore, incolore, porta i rizoidi.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.19"
+  },
+  {
+    "id": "bot-p4-elateri-015",
+    "topic": "botanica",
+    "question": "Quale funzione hanno gli elateri nello sporofito delle epatiche?",
+    "suggestion": "Si allungano e si muovono.",
+    "options": [
+      "Nutrono lo sporofito tramite la placenta",
+      "Ancorano saldamente lo sporofito al gametofito sottostante",
+      "Contribuiscono alla dispersione delle spore"
+    ],
+    "correctIndex": 2,
+    "explanation": "Gli elateri sono cellule allungate che, con i loro movimenti, contribuiscono alla dispersione delle spore.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.19"
+  },
+  {
+    "id": "bot-p4-ombrelle-016",
+    "topic": "botanica",
+    "question": "In Marchantia, che cosa portano le ombrelle archegoniofore?",
+    "suggestion": "Il nome indica che cosa 'portano'.",
+    "options": [
+      "Gli anteridi",
+      "Gli sporangi con le spore",
+      "Gli archegoni"
+    ],
+    "correctIndex": 2,
+    "explanation": "In Marchantia i gametangi si trovano su strutture che si elevano dal tallo: le ombrelle archegoniofore portano archegoni, le anteridiofore anteridi.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.19"
+  },
+  {
+    "id": "bot-p4-antocerote-017",
+    "topic": "botanica",
+    "question": "Perché le antocerote sono considerate un possibile antenato delle piante più evolute?",
+    "suggestion": "Pensa al rapporto tra sporofito e gametofito.",
+    "options": [
+      "Perché solo in questo phylum lo sporofito è indipendente dal gametofito",
+      "Perché sono l'unico phylum di briofite con tessuti vascolari lignificati e radici",
+      "Perché producono semi nudi su foglie modificate chiamate sporofilli"
+    ],
+    "correctIndex": 0,
+    "explanation": "Solo nelle antocerote lo sporofito è indipendente dal gametofito: per questo sono considerate un possibile antenato delle piante più evolute.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.20"
+  },
+  {
+    "id": "bot-p4-antocerote-nome-018",
+    "topic": "botanica",
+    "question": "Perché le antocerote sono dette «erbe cornute»?",
+    "suggestion": "Guarda gli sporofiti a maturità.",
+    "options": [
+      "Perché gli sporofiti allungati si aprono a corno per liberare le spore",
+      "Per le foglie appuntite disposte a corona",
+      "Per le spine rigide presenti sul margine della rosetta basale del tallo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Gli sporofiti delle antocerote sono allungati e arrotolati e a maturità si aprono a formare un corno per liberare le spore.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.20"
+  },
+  {
+    "id": "bot-p4-protonema-019",
+    "topic": "botanica",
+    "question": "Che cos'è il protonema dei muschi?",
+    "suggestion": "Deriva dalla germinazione di una spora.",
+    "options": [
+      "Lo stadio giovanile del gametofito",
+      "Il tessuto di conduzione dei fotosintati",
+      "Il residuo del gametofito in cima alla capsula"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il protonema è lo stadio giovanile del gametofito, che deriva dalla germinazione di una spora; da esso si differenziano rizoide e cormoide.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.20"
+  },
+  {
+    "id": "bot-p4-idroma-020",
+    "topic": "botanica",
+    "question": "Nei muschi, quale pseudotessuto conduce acqua e sali?",
+    "suggestion": "'Idro-' = acqua.",
+    "options": [
+      "Lo stereoma, formato da stereidi",
+      "Il leptoma, formato da leptoidi",
+      "L'idroma, formato da idroidi"
+    ],
+    "correctIndex": 2,
+    "explanation": "Idroma (idroidi): acqua e sali; leptoma (leptoidi): fotosintati; stereoma (stereidi): sostegno.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.20"
+  },
+  {
+    "id": "bot-p4-leptoma-021",
+    "topic": "botanica",
+    "question": "Che cosa trasporta il leptoma nei muschi?",
+    "suggestion": "Le sue cellule sono allungate con estremità rigonfie.",
+    "options": [
+      "I fotosintati",
+      "Acqua e sali minerali",
+      "Le spore verso la capsula"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il leptoma, formato da leptoidi allungati con estremità rigonfie, trasporta i fotosintati (zuccheri prodotti dalla fotosintesi).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.20"
+  },
+  {
+    "id": "bot-p4-caliptra-muschio-022",
+    "topic": "botanica",
+    "question": "Che cos'è la caliptra in cima allo sporofito di un muschio?",
+    "suggestion": "È di natura aploide.",
+    "options": [
+      "Il tessuto sporigeno in cui si formano le spore per meiosi",
+      "Il piede che collega lo sporofito alla placenta",
+      "Il residuo del gametofito"
+    ],
+    "correctIndex": 2,
+    "explanation": "In cima allo sporofito del muschio si trova la caliptra, residuo del gametofito (n); sotto c'è la capsula con il tessuto sporigeno, sostenuta dalla seta.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.20"
+  },
+  {
+    "id": "bot-p4-acrocarpico-023",
+    "topic": "botanica",
+    "question": "Quando lo sporofito di un muschio si dice acrocarpico?",
+    "suggestion": "'Acro-' = all'apice.",
+    "options": [
+      "Quando sporge lateralmente",
+      "Quando è in posizione eretta",
+      "Quando è appeso a testa in giù"
+    ],
+    "correctIndex": 1,
+    "explanation": "Lo sporofito è acrocarpico se in posizione eretta, pleurocarpico se sporge lateralmente. Non è mai appeso a testa in giù: cresce verso l'alto dal gametofito.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.20"
+  },
+  {
+    "id": "bot-p4-crittogame-024",
+    "topic": "botanica",
+    "question": "Perché le pteridofite sono dette crittogame vascolari?",
+    "suggestion": "Hanno vasi, ma niente fiori e semi.",
+    "options": [
+      "Perché sono vascolari, prive di fiori e semi, e si riproducono tramite spore",
+      "Perché producono semi nudi ma non possiedono alcun vaso conduttore lignificato",
+      "Perché sono prive di vasi e vivono nascoste nel sottobosco umido"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le crittogame vascolari sono piante vascolari prive di fiori e semi, che si riproducono tramite spore.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.21"
+  },
+  {
+    "id": "bot-p4-cormo-sistemi-025",
+    "topic": "botanica",
+    "question": "In quali tre sistemi sono differenziati i tessuti delle cormofite?",
+    "suggestion": "Uno di essi riguarda il rivestimento.",
+    "options": [
+      "Sistema radicale, fogliare e fiorale, come nelle angiosperme",
+      "Stereoma, idroma e leptoma",
+      "Sistema tegumentale, fondamentale e conduttore"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le cormofite hanno tre sistemi di tessuti: tegumentale (rizoderma, epidermide), fondamentale (parenchimi e tessuti meccanici) e conduttore (tessuti vascolari).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.21"
+  },
+  {
+    "id": "bot-p4-tracheidi-026",
+    "topic": "botanica",
+    "question": "Quali elementi vascolari sono comuni a tutte le specie vascolari?",
+    "suggestion": "Le trachee sono presenti solo in angiosperme e alcune gimnosperme.",
+    "options": [
+      "Le trachee",
+      "Le tracheidi",
+      "I tubi cribrosi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le tracheidi, cellule allungate che conducono l'acqua, sono comuni a tutte le specie vascolari e comparvero per prime nelle pteridofite; trachee ed elementi dei vasi solo in angiosperme e alcune gimnosperme.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.21"
+  },
+  {
+    "id": "bot-p4-eustele-027",
+    "topic": "botanica",
+    "question": "Perché l'eustele è considerata la struttura vascolare più evoluta?",
+    "suggestion": "I fasci sono distinti tra loro.",
+    "options": [
+      "Perché i fasci indipendenti permettono di sopravvivere al danno di alcuni di essi",
+      "Perché concentra tutti i tessuti vascolari in un unico asse centrale molto robusto",
+      "Perché introduce un midollo parenchimatico centrale privo di lacune fogliari"
+    ],
+    "correctIndex": 0,
+    "explanation": "L'eustele, tipica di angiosperme e gimnosperme, ha fasci vascolari distinti e indipendenti: la pianta sopravvive anche se uno o più fasci vengono danneggiati. L'asse unico è la protostele, il midollo centrale la sifonostele.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf pp.21-22"
+  },
+  {
+    "id": "bot-p4-fill-protostele-028",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "La forma primordiale di stele, con i tessuti vascolari concentrati in un unico asse centrale, si chiama ___.",
+    "answers": [["protostele"]],
+    "suggestion": "'Proto-' = primo.",
+    "explanation": "La protostele, con accrescimento solo primario, è tuttora presente in alcune licofite.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.21"
+  },
+  {
+    "id": "bot-p4-microfilli-029",
+    "topic": "botanica",
+    "question": "Secondo la teoria telomica, che cosa distingue i microfilli dai megafilli?",
+    "suggestion": "Conta le nervature.",
+    "options": [
+      "I microfilli hanno più nervature dalla sifonostele, i megafilli una sola",
+      "I microfilli hanno un'unica nervatura, i megafilli più nervature",
+      "I microfilli sono tipici delle spermatofite, i megafilli dei licopodi"
+    ],
+    "correctIndex": 1,
+    "explanation": "I microfilli (licopodi) hanno un unico fascio vascolare e derivano da enazioni laterali; i megafilli (felci e spermatofite) hanno più nervature derivanti dalla sifonostele.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.22"
+  },
+  {
+    "id": "bot-p4-isospore-030",
+    "topic": "botanica",
+    "question": "Che cosa sono le isospore?",
+    "suggestion": "'Iso-' = uguale.",
+    "options": [
+      "Spore tutte uguali tra loro",
+      "Spore divise in microspore e megaspore",
+      "Spore prodotte solo per mitosi"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le isospore sono tutte uguali (felci ed equiseti); le eterospore si dividono in microspore e megaspore (spermatofite, alcune licofite e felci).",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.22"
+  },
+  {
+    "id": "bot-p4-gametofiti-eterosporee-031",
+    "topic": "botanica",
+    "question": "Che cosa distingue i gametofiti delle piante eterosporee da quelli delle isosporee?",
+    "suggestion": "Pensa alla nutrizione.",
+    "options": [
+      "Sono indipendenti dallo sporofito per la nutrizione",
+      "Dipendono dallo sporofito per i nutrienti",
+      "Sono sempre bisessuali, con anteridi e archegoni insieme"
+    ],
+    "correctIndex": 1,
+    "explanation": "I gametofiti delle isosporee sono indipendenti dallo sporofito per la nutrizione; quelli delle eterosporee dipendono dallo sporofito per i nutrienti.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.22"
+  },
+  {
+    "id": "bot-p4-fill-protallo-032",
+    "type": "fill",
+    "topic": "botanica",
+    "question": "Il gametofito delle pteridofite, di dimensioni ridotte e indipendente dallo sporofito, si chiama ___.",
+    "answers": [["protallo", "protallio"]],
+    "suggestion": "Nelle felci è cuoriforme.",
+    "explanation": "Il gametofito delle pteridofite è detto protallo; lo sporofito è la parte osservabile, cormoide e vascolarizzata.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.23"
+  },
+  {
+    "id": "bot-p4-leptosporangi-033",
+    "topic": "botanica",
+    "question": "Che cosa distingue un leptosporangio da un eusporangio?",
+    "suggestion": "Guarda il numero di cellule da cui ha origine.",
+    "options": [
+      "Il leptosporangio deriva da un gruppo di cellule e produce spore più numerose",
+      "Il leptosporangio ha origine da un'unica cellula ed è circondato dall'annulus",
+      "Il leptosporangio è tipico di licofite ed equiseti, l'eusporangio delle Monilophyta"
+    ],
+    "correctIndex": 1,
+    "explanation": "Il leptosporangio ha origine da un'unica cellula, con capsula circondata dall'annulus (tipico delle Monilophyta); l'eusporangio deriva da un gruppo di cellule con tappeto nutritivo (licofite, equiseti).",
+    "difficulty": "hard",
+    "source": "Dispense_Botanica_Snella.pdf p.23"
+  },
+  {
+    "id": "bot-p4-licofite-monilofite-034",
+    "topic": "botanica",
+    "question": "In quali due categorie principali si dividono le pteridofite?",
+    "suggestion": "Una ha microfilli, l'altra megafilli.",
+    "options": [
+      "Epatiche e antocerote",
+      "Gimnosperme e angiosperme",
+      "Licofite e monilofite"
+    ],
+    "correctIndex": 2,
+    "explanation": "Le pteridofite, gruppo monofiletico, si dividono in licofite (con microfilli) e monilofite (con megafilli).",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.23"
+  },
+  {
+    "id": "bot-p4-rhyniophyta-035",
+    "topic": "botanica",
+    "question": "Quale gruppo estinto di pteridofite presentava stomi su tutta la superficie?",
+    "suggestion": "Gli Zosterophyllophyta li avevano solo superiormente.",
+    "options": [
+      "Trimerophytophyta",
+      "Zosterophyllophyta",
+      "Rhyniophyta"
+    ],
+    "correctIndex": 2,
+    "explanation": "Rhyniophyta: stomi su tutta la superficie; Zosterophyllophyta: stomi solo superiormente e sporangi laterali; Trimerophytophyta: divisioni trimere.",
+    "difficulty": "hard",
+    "source": "Dispense_Botanica_Snella.pdf p.24"
+  },
+  {
+    "id": "bot-p4-strobilo-036",
+    "topic": "botanica",
+    "question": "Nelle Lycopodiaceae, dove si concentrano gli sporangi?",
+    "suggestion": "È una struttura a forma di cono.",
+    "options": [
+      "Nelle zone ascellari delle foglie, dove producono eterospore",
+      "Alla base delle foglie di un rizoma carnoso acquatico",
+      "All'apice dello sporofito, nello strobilo"
+    ],
+    "correctIndex": 2,
+    "explanation": "Nelle Lycopodiaceae gli sporangi sono all'apice, nello strobilo, e producono isospore. Le zone ascellari sono delle Selaginellaceae, la base delle foglie delle Isoetaceae.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.24"
+  },
+  {
+    "id": "bot-p4-selaginella-037",
+    "topic": "botanica",
+    "question": "Qual è l'unica differenza tra il ciclo delle Selaginellaceae e quello delle Lycopodiaceae?",
+    "suggestion": "Riguarda il tipo di spore.",
+    "options": [
+      "Le Selaginellaceae sono eterosporee e originano gametofiti distinti",
+      "Le Selaginellaceae non presentano alcuna alternanza di generazioni nel ciclo",
+      "Le Selaginellaceae producono semi nudi negli strobili"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il ciclo è identico, ma le Selaginellaceae sono eterosporee: micro- e megasporangi sullo stesso strobilo originano micro- e megagametofiti distinti.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.24"
+  },
+  {
+    "id": "bot-p4-isoetaceae-cam-038",
+    "topic": "botanica",
+    "question": "Quale via fotosintetica sfruttano le Isoetaceae?",
+    "suggestion": "La CO₂ viene fissata di notte.",
+    "options": [
+      "La fotosintesi CAM",
+      "La fotosintesi anossigenica",
+      "La chemiosintesi da zolfo"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le Isoetaceae, piante acquatiche con rizoma carnoso, sfruttano la fotosintesi CAM, in cui la CO₂ è fissata di notte e conservata come acido organico.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.24"
+  },
+  {
+    "id": "bot-p4-fronda-039",
+    "topic": "botanica",
+    "question": "Come si chiama l'asse centrale della fronda di una felce?",
+    "suggestion": "Porta le pinne.",
+    "options": [
+      "Stipite",
+      "Seta",
+      "Rachide",
+      "Pastorale"
+    ],
+    "correctIndex": 2,
+    "explanation": "Ogni fronda ha un rachide centrale con pinne, ramificate in pinnule; il pastorale è la fronda giovane arrotolata su sé stessa.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.24"
+  },
+  {
+    "id": "bot-p4-sori-040",
+    "topic": "botanica",
+    "question": "Nelle Polypodiopsida, come si chiama la membrana che spesso protegge i sori?",
+    "suggestion": "Gli sporangi stanno sotto la fronda.",
+    "options": [
+      "Annulus",
+      "Indusio",
+      "Caliptra"
+    ],
+    "correctIndex": 1,
+    "explanation": "Gli sporangi si trovano sotto la fronda in sori, spesso protetti dall'indusio; l'annulus è la fila di cellule che rompe lo sporangio liberando le spore.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.25"
+  },
+  {
+    "id": "bot-p4-annulus-041",
+    "topic": "botanica",
+    "question": "Come libera le spore lo sporangio di una felce leptosporangiata?",
+    "suggestion": "Una fila di cellule a parete ispessita reagisce alla disidratazione.",
+    "options": [
+      "L'indusio si stacca e lascia cadere tutte le spore a terra",
+      "L'annulus si contrae disidratandosi e rompe lo sporangio",
+      "Gli elateri si allungano e spingono fuori le spore dalla capsula"
+    ],
+    "correctIndex": 1,
+    "explanation": "Ogni sporangio ha un annulus di cellule a parete ispessita: disidratandosi si contrae, rompe lo sporangio e libera le spore. Gli elateri sono delle epatiche.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.25"
+  },
+  {
+    "id": "bot-p4-protallo-felce-042",
+    "topic": "botanica",
+    "question": "Come è fatto il protallo di una felce?",
+    "suggestion": "Ha la forma di un simbolo romantico.",
+    "options": [
+      "Appiattito, autotrofo e cuoriforme",
+      "Sotterraneo, simile a un tubero e privo di clorofilla",
+      "Eretto, ramificato e dotato di vere radici"
+    ],
+    "correctIndex": 0,
+    "explanation": "Il protallo è appiattito, autotrofo e cuoriforme; anteridi e archegoni si sviluppano sulla parte inferiore. I gametofiti a forma di tubero sotterraneo sono quelli degli equiseti.",
+    "difficulty": "easy",
+    "source": "Dispense_Botanica_Snella.pdf p.25"
+  },
+  {
+    "id": "bot-p4-felci-acquatiche-043",
+    "topic": "botanica",
+    "question": "Che cosa rende particolari le felci acquatiche tra le Polypodiopsida?",
+    "suggestion": "Le altre Polypodiopsida sono isosporee.",
+    "options": [
+      "Sono le uniche felci leptosporangiate eterosporee",
+      "Sono le uniche felci prive di sporangi",
+      "Sono le uniche felci con gametofito dominante sullo sporofito"
+    ],
+    "correctIndex": 0,
+    "explanation": "Le felci acquatiche sono le uniche felci leptosporangiate eterosporee; hanno foglie galleggianti e catene di sori galleggianti.",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.25"
+  },
+  {
+    "id": "bot-p4-equiseti-044",
+    "topic": "botanica",
+    "question": "Come si presentano gli sporofiti delle Equisetopsida attuali?",
+    "suggestion": "Erano arboree nel Devoniano.",
+    "options": [
+      "Alberi simili a palme con foglie pennato-composte",
+      "Fusti articolati con foglie piccole e squamose",
+      "Rosette basali da cui si dipartono sporofiti a corno"
+    ],
+    "correctIndex": 1,
+    "explanation": "Oggi le Equisetopsida sono prevalentemente erbacee, con sporofiti a fusti articolati e foglie piccole e squamose (brattee).",
+    "difficulty": "medium",
+    "source": "Dispense_Botanica_Snella.pdf p.25"
+  },
+  {
+    "id": "bot-p4-psilopsida-045",
+    "topic": "botanica",
+    "question": "Con quali organismi sono simbionti i gametofiti ipogei delle Psilopsida?",
+    "suggestion": "Formano endomicorrize.",
+    "options": [
+      "Con cianobatteri azotofissatori",
+      "Con funghi",
+      "Con alghe verdi"
+    ],
+    "correctIndex": 1,
+    "explanation": "Le Psilopsida hanno gametofiti bisessuali ipogei simbionti con funghi, in endomicorrize.",
+    "difficulty": "hard",
+    "source": "Dispense_Botanica_Snella.pdf p.24"
+  }
+]

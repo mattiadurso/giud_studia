@@ -707,6 +707,48 @@
           "count": 14
         }
       ]
+    },
+    {
+      "topic": "botanica",
+      "label": "Botanica (Bio 1)",
+      "files": [
+        {
+          "species": "Parte I — Tassonomia, specie e classificazione",
+          "file": "Bio_1/p1-tassonomia.json",
+          "source": "docs/Bio 1/Dispense_Botanica_Snella.pdf",
+          "count": 34
+        },
+        {
+          "species": "Parte II — Procarioti: Bacteria, cianobatteri, Archaea",
+          "file": "Bio_1/p2-procarioti.json",
+          "source": "docs/Bio 1/Dispense_Botanica_Snella.pdf",
+          "count": 30
+        },
+        {
+          "species": "Parte III — Eucarioti, cicli vitali e alghe",
+          "file": "Bio_1/p3-eucarioti-alghe.json",
+          "source": "docs/Bio 1/Dispense_Botanica_Snella.pdf",
+          "count": 42
+        },
+        {
+          "species": "Parte IV — Briofite e pteridofite",
+          "file": "Bio_1/p4-briofite-pteridofite.json",
+          "source": "docs/Bio 1/Dispense_Botanica_Snella.pdf",
+          "count": 45
+        },
+        {
+          "species": "Parte V — Gimnosperme e angiosperme",
+          "file": "Bio_1/p5-gimnosperme-angiosperme.json",
+          "source": "docs/Bio 1/Dispense_Botanica_Snella.pdf",
+          "count": 42
+        },
+        {
+          "species": "Parte V — Funghi e licheni",
+          "file": "Bio_1/p6-funghi-licheni.json",
+          "source": "docs/Bio 1/Dispense_Botanica_Snella.pdf",
+          "count": 34
+        }
+      ]
     }
   ]
 }
